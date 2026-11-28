@@ -13,6 +13,11 @@ export type ResultYear = {
 
 export const results: ResultYear[] = [
   {
+    year: 2026,
+    url: 'https://results.project88hub.com/e/great-gobbler-5k-2026?race_uuid=ee161afb-53d2-4cd2-9184-7620f691222a',
+    finishers: 1238
+  },
+  {
     year: 2025,
     url: 'https://www.athlinks.com/event/15908/results/Event/1128690/Results',
     finishers: 1349

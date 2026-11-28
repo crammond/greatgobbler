@@ -15,3 +15,11 @@ them. Tied finishers share a place.
 | 2025 | 1128690        | 1,349     |
 
 These years are not yet in `Great_Gobbler_5K_Results_2003-2025.xlsx`.
+
+## 2026
+
+`2026/results.csv` was downloaded from Project88's results API on 2026-11-28, from the event page
+<https://results.project88hub.com/e/great-gobbler-5k-2026?race_uuid=ee161afb-53d2-4cd2-9184-7620f691222a>:
+1,238 finishers, all marked provisional by the timer at the time of download. Columns are overall
+place, bib, name, age, sex, chip time, gun time and gender place; Project88 doesn't publish city
+or state. Tied finishers share a place.
