@@ -1,6 +1,7 @@
 <script lang="ts">
   import northLogo from '#lib/assets/titan_logo.png';
   import southLogo from '#lib/assets/panther_logo.png';
+  import ThemeToggle from '#lib/components/ThemeToggle.svelte';
   import { links } from '#lib/race.ts';
 </script>
 
@@ -23,6 +24,7 @@
         <img src={northLogo} alt="Nashua High School North" width="34" height="34" />
         <img src={southLogo} alt="Nashua High School South" width="34" height="34" />
       </p>
+      <div class="theme"><ThemeToggle /></div>
     </div>
   </div>
 </footer>
@@ -65,6 +67,12 @@
 
   a {
     color: #fff;
+  }
+
+  .theme {
+    flex-basis: 100%;
+    padding-top: 14px;
+    border-top: 1px solid rgb(255 255 255 / 0.12);
   }
 
   .schools {

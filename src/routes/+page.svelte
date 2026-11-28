@@ -226,11 +226,16 @@
 
   .presented a {
     display: block;
+    align-self: flex-start;
+    /* A light chip so the logo stays legible in dark mode. */
+    background: var(--logo-bg);
+    border-radius: 8px;
+    padding: var(--logo-chip-pad);
   }
 
   .presented img {
     display: block;
-    height: 46px;
+    height: 42px;
     width: auto;
     max-width: 100%;
     object-fit: contain;
@@ -245,7 +250,7 @@
     list-style: none;
     margin: 0;
     padding: 22px 28px;
-    background: #fff;
+    background: var(--logo-bg);
     display: flex;
     flex-wrap: wrap;
     align-items: center;

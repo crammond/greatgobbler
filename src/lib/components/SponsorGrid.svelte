@@ -30,7 +30,10 @@
     grid-template-columns: 1fr minmax(0, 1.4fr);
     align-items: center;
     gap: 24px 40px;
-    background: #fff;
+    /* White box for the logo, so keep its text on the light palette too. */
+    color-scheme: light;
+    color: var(--ink);
+    background: var(--logo-bg);
     border: 2px solid var(--orange);
     border-radius: 18px;
     padding: 28px 36px;
@@ -81,7 +84,7 @@
   }
 
   li > a {
-    background: #fff;
+    background: var(--logo-bg);
     border: 1px solid var(--rule);
     border-radius: 14px;
     /* Tall enough for a square logo of the shared area. */

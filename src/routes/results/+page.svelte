@@ -107,7 +107,7 @@
 
   a {
     white-space: nowrap;
-    color: var(--orange-dk);
+    color: var(--link);
     font-weight: 600;
     text-decoration: none;
   }

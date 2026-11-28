@@ -109,7 +109,7 @@
   }
 
   .bar.alumni.active span {
-    background: #142b52;
+    background: var(--navy-dk);
   }
 
   .alumni span,
