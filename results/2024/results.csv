@@ -1,0 +1,993 @@
+Place,Bib,Name,Age,Sex,City,State,Time,Gender place
+1,69,Rory Curran,22,M,Nashua,New Hampshire,15:55,1
+2,951,Scott Mindel,38,M,Burlington,Massachusetts,16:15,2
+3,222,David Vorbach,25,M,Nashua,New Hampshire,16:17,3
+4,350,Andrew Kosiba,15,M,Dunstable,Massachusetts,16:30,4
+5,709,Dante Castellano,18,M,Nashua,New Hampshire,16:35,5
+6,390,Peter Carignan,34,M,Portsmouth,New Hampshire,16:59,6
+7,444,Andrew LaFlamme,19,M,NASHUA,New Hampshire,17:28,7
+8,1047,Cooper Downey,21,M,HUDSON,New Hampshire,17:39,8
+9,993,Caroline Towle,23,F,BEDFORD,Massachusetts,17:40,1
+10,4,Cole Burns,16,M,Nashua,New Hampshire,17:42,9
+11,201,Peter Fortunato,38,M,HUDSON,New Hampshire,17:45,10
+12,38,Jimmy Reel,22,M,NASHUA,New Hampshire,17:48,11
+13,1007,Dan Fleming,38,M,CAMBRIDGE,Massachusetts,17:54,12
+14,376,Rishav Sood,19,M,Nashua,New Hampshire,18:04,13
+15,413,Ryan DuVarney,17,M,NASHUA,New Hampshire,18:24,14
+16,695,Clifford Teixeira,19,M,Nashua,New Hampshire,18:25,15
+17,18,Camdon Brien,18,M,NASHUA,New Hampshire,18:32,16
+18,1116,Samuel Prescott,16,M,Amherst,New Hampshire,18:35,17
+19,912,Ethan Levesque,16,M,Tyngsboro,Massachusetts,18:41,18
+20,354,Vedanth Penumatsa,18,M,Nashua,New Hampshire,18:51,19
+21,30,Alexander Odom,20,M,Nashua,New Hampshire,19:01,20
+22,927,Craig Hammond,29,M,WOBURN,Massachusetts,19:03,21
+23,900,Matt Kaiser,33,M,Ponte Vedra,Florida,19:08,22
+24,223,Nathan Dsilva,16,M,Nashua,New Hampshire,19:12,23
+25,725,Evan Jean,14,M,Nashua,New Hampshire,19:14,24
+26,110,Will Scott,16,M,Hollis,New Hampshire,19:17,25
+27,817,Jack Stankard,13,M,Oakland,New Jersey,19:19,26
+28,576,John Dewolf,36,M,Pittsfield,Massachusetts,19:22,27
+29,1148,Thomas Bondaruk,20,M,HUDSON,New Hampshire,19:24,28
+30,148,Michael Bauer,20,M,Brookline,New Hampshire,19:36,29
+31,213,Tyler McLaren,28,M,BROOKLYN,New York,19:36,30
+32,1010,Michael O'Neill,56,M,Hollis,New Hampshire,19:37,31
+33,484,Owen Gagnon,16,M,NASHUA,New Hampshire,19:42,32
+34,142,Lincoln OBrien,16,M,Nashua,New Hampshire,19:44,33
+35,309,CJ Vallie,30,M,Nashua,New Hampshire,19:44,34
+36,899,Alexandra Mindel,39,F,Burlington,Massachusetts,19:45,2
+37,941,Thomas White,14,M,Nashua,New Hampshire,19:47,35
+38,998,Aiden OLeary,14,M,Hudson,New Hampshire,19:49,36
+39,853,Kayla Farren,28,F,Boston,Massachusetts,19:55,3
+40,677,Justin Page,31,M,Washington,District of Columbia,19:56,37
+41,1103,Cyrus Forcier,25,M,Nashua,New Hampshire,20:03,38
+42,965,Brian Ruhm,59,M,Hollis,New Hampshire,20:05,39
+43,767,Andrew Thibeault,16,M,NASHUA,New Hampshire,20:05,40
+44,508,Carl Sieber,35,M,Chelmsford,Massachusetts,20:17,41
+45,686,Maggie Brice,40,F,Nashua,New Hampshire,20:20,4
+46,736,Joshua Mathson,18,M,Nashua,New Hampshire,20:21,42
+47,310,Tiana Vallie,29,F,Nashua,New Hampshire,20:21,5
+48,377,John Kennedy,41,M,Nashua,New Hampshire,20:21,43
+49,521,Keith ODonnell,19,M,Nashua,New Hampshire,20:25,44
+50,1074,Adam Letizio,39,M,Windham,New Hampshire,20:28,45
+51,125,Benjamin Girouard,17,M,Nashua,New Hampshire,20:32,46
+52,901,Corey Hawkins,26,M,LAUREL,Maryland,20:33,47
+53,618,Griffin Gauvreau,15,M,Lowell,Massachusetts,20:35,48
+54,801,Jake Shepard,11,M,NASHUA,New Hampshire,20:43,49
+55,504,Christian Moura,25,M,NASHUA,New Hampshire,20:51,50
+56,1001,Hannah Nangle,21,F,Lowell,Massachusetts,20:57,6
+57,582,Trevor Krolak,29,M,BOSTON,Massachusetts,20:58,51
+58,66,Sara Perfetto,23,F,Montréal,,21:00,7
+59,678,Nick Page,28,M,New York,New York,21:03,52
+60,823,Arjun Mudan,34,M,Medford,Massachusetts,21:03,53
+61,296,Caden Hedquist,23,M,Nashua,New Hampshire,21:04,54
+62,1106,Kevin Genao,25,M,Nashua,New Hampshire,21:04,55
+63,911,Hannah Levesque,13,F,Tyngsboro,Massachusetts,21:06,8
+64,187,Gavin Suchecki,16,M,NASHUA,New Hampshire,21:08,56
+65,913,Philip Levesque,45,M,Tyngsboro,Massachusetts,21:11,57
+66,80,Braeden Carey,13,M,Hudson,New Hampshire,21:11,58
+67,997,Justin Hunt,25,M,Nashua,New Hampshire,21:13,59
+68,193,Dody Eid,26,M,Nashua,New Hampshire,21:19,60
+69,1072,Hayley Katkowski,30,F,Westford,Massachusetts,21:25,9
+70,717,Thanasi Miris,16,M,Nashua,New Hampshire,21:26,61
+71,872,Jack Kostansek,16,M,Nashua,New Hampshire,21:27,62
+72,293,Colby Martel,23,M,Nashua,New Hampshire,21:27,63
+73,989,Mark Crane,57,M,Nashu,New Hampshire,21:27,64
+74,419,Jack Desjardins,18,M,NashuaNashua,New Hampshire,21:34,65
+75,469,Nick Meyer,15,M,HUDSON,New Hampshire,21:35,66
+76,891,Calvin Navarro,12,M,Nashua,New Hampshire,21:45,67
+77,141,Steve Logan,36,M,NASHUA,New Hampshire,21:53,68
+78,118,Nathanael Judge,26,M,Greenville,South Carolina,21:54,69
+79,1185,Wesley Prettyman,28,M,Tampa,Florida,21:55,70
+80,483,Roman Mrozek,49,M,NASHUA,New Hampshire,22:02,71
+81,792,Jacob Beauregard,13,M,Nashua,New Hampshire,22:05,72
+82,715,Katie Grosso,34,F,NASHUA,New Hampshire,22:07,10
+83,676,Karl Gottschalk,32,M,Keene,New Hampshire,22:08,73
+84,139,Nathan Hyde,24,M,Nashua,New Hampshire,22:08,74
+85,1203,Colin McMahon,22,M,Nashua,New Hampshire,22:12,75
+86,775,Damon Clark,18,M,Nashua,New Hampshire,22:23,76
+87,986,caleb Johnson,21,M,HUDSON,New Hampshire,22:25,77
+88,155,Timothy MacLean,45,M,NASHUA,New Hampshire,22:26,78
+89,575,Rachel Dewolf,36,F,Pittsfield,Massachusetts,22:27,11
+90,1076,Alden Letizio,14,M,Windham,New Hampshire,22:27,79
+91,603,Edwin Dillaby,45,M,Nashua,New Hampshire,22:31,80
+92,529,Nicholas Escobar,17,M,HOLLIS,New Hampshire,22:32,81
+93,1052,Aren Kennedy,24,M,NASHUA,New Hampshire,22:33,82
+94,1189,Matthew Chau,16,M,HUDSON,New Hampshire,22:33,83
+95,29,Andrew Samos,15,M,Nashua,New Hampshire,22:35,84
+96,1113,Julie Nigro,24,F,Bedford,New Hampshire,22:36,12
+97,579,Rose Zhao,26,F,BOSTON,Massachusetts,22:36,13
+98,117,Samuel Judge,30,M,HOLLIS,New Hampshire,22:37,85
+99,1024,James Deichmann,22,M,Nashua,New Hampshire,22:41,86
+100,731,Allison Lilly,25,F,BELMONT,Massachusetts,22:46,14
+101,637,Em Goyette,18,F,Nashua,New Hampshire,22:46,15
+102,1180,Bill Dacier,40,M,Chelmsford,Massachusetts,22:47,87
+103,341,Joseph Horton,36,M,Nashua,New Hampshire,22:49,88
+104,70,Hunter Demers,15,M,Pelham,New Hampshire,22:49,89
+105,27,Coleman Scott,16,M,Hollis,New Hampshire,22:51,90
+106,1201,Armand Kazandjian,26,F,HUDSON,New Hampshire,22:52,16
+107,522,Carson Fischer,17,M,Merrimack,New Hampshire,22:53,91
+108,520,Karina ODonnell,18,F,NASHUA,New Hampshire,22:54,17
+109,1209,Ryan Olson,28,M,Nashua,New Hampshire,22:56,92
+110,1022,Evan Pereyra,10,M,Nashua,New Hampshire,22:56,93
+111,1159,Michael Cleary,37,M,Nashua,New Hampshire,22:57,94
+112,680,Emerson Warren,19,M,Hollis,New Hampshire,23:00,95
+113,1087,William Hanson,22,M,Chelmsford,Massachusetts,23:02,96
+114,447,Joshua Gue,50,M,MILFORD,New Hampshire,23:03,97
+115,762,Gillon Lilly,18,M,DUNSTABLE,Massachusetts,23:07,98
+116,759,Devin Gomes,16,M,Brookline,New Hampshire,23:07,99
+117,269,Braedon Maziarz,15,M,Nashua,New Hampshire,23:10,100
+118,11,Oscar Burns,13,M,Nashua,New Hampshire,23:14,101
+119,464,Patrick Kitchen,25,M,North Andover,Massachusetts,23:14,102
+120,722,Reed Nicholson,30,M,London,Ontario,23:15,103
+121,461,Caroline O'Shea,26,F,Nashua,New Hampshire,23:16,18
+122,1011,Suzanne Barker,54,F,Hudson,New Hampshire,23:21,19
+123,146,Joseph Bauer,50,M,Brookline,New Hampshire,23:23,104
+124,1079,Kyle Mitchell,20,M,Nashua,New Hampshire,23:24,105
+125,763,Gavin Lilly,22,M,DUNSTABLE,Massachusetts,23:25,106
+126,1150,Mason Bacotti,12,M,Londonderry,New Hampshire,23:33,107
+127,949,Matthew Curran,27,M,Charlestown,Massachusetts,23:34,108
+128,983,Kevin Flaherty,23,M,Nashua,New Hampshire,23:36,109
+129,992,Michael Bisbee,31,M,Nashua,New Hampshire,23:38,110
+130,987,Kevin Johnson,53,M,HUDSON,New Hampshire,23:41,111
+131,799,Evangeline Taylor,17,F,Mendon,Vermont,23:43,20
+132,837,Sarah Frye,16,F,Nashua,New Hampshire,23:43,21
+133,353,Suresh Penumatsa,53,M,Nashua,New Hampshire,23:44,112
+134,690,Siobhan O'Sullivan,10,F,NASHUA,New Hampshire,23:44,22
+135,129,Avy Vacher,10,F,NASHUA,New Hampshire,23:49,23
+136,1133,Hiroshi Arai,22,M,Allston,Massachusetts,23:49,113
+137,362,Sawyer Brown,14,M,Merrimack,New Hampshire,23:50,114
+138,1005,Callum Meredith,30,M,NASHUA,New Hampshire,23:52,115
+139,140,Patrick Hyde,22,M,Nashua,New Hampshire,23:54,116
+140,897,Curtis Johnson,24,M,HUDSON,New Hampshire,23:55,117
+141,1157,Andras Bencze,22,M,Nashua,New Hampshire,23:59,118
+142,852,Kelsi Farren,26,F,Boston,Massachusetts,24:00,24
+143,854,Greg Karpacz,30,M,Boston,Massachusetts,24:00,119
+144,215,Kobe Spinney,18,M,NASHUA,New Hampshire,24:02,120
+145,1006,Katherine Meredith,31,F,NASHUA,New Hampshire,24:02,25
+146,1019,Jason Dieffenbacher,45,M,HOLLIS,New Hampshire,24:02,121
+147,732,Garran Lilly,20,M,Dunstable,Massachusetts,24:04,122
+148,886,Nathan Malorzo,24,M,Nashua,New Hampshire,24:06,123
+149,838,Allison Frye,16,F,Nashua,New Hampshire,24:08,26
+150,778,Amanda Costantino,13,F,GANSEVOORT,New York,24:09,27
+151,285,Sam Nardone,15,M,Nashua,New Hampshire,24:13,124
+152,1207,Tylee Thurber,23,F,Nashua,New Hampshire,24:14,28
+153,194,Yasmin Luthra,25,F,Seattle,Washington,24:18,29
+154,182,Joshua Shaw,34,M,Nashua,New Hampshire,24:19,125
+155,247,Robert Foley,35,M,Pelham,New Hampshire,24:22,126
+156,286,Matt Nardone,19,M,Nashua,New Hampshire,24:23,127
+157,1182,Sam Spence,26,M,Dracut,Massachusetts,24:24,128
+158,197,Jake Wood,12,M,PELHAM,New Hampshire,24:26,129
+159,877,Andrew Janiga,35,M,Nashua,New Hampshire,24:31,130
+160,1152,Ronen Shpindler,16,M,Hollis,New Hampshire,24:34,131
+161,150,Sarah Bauer,16,F,Brookline,New Hampshire,24:39,30
+162,1125,Colby Whelan,16,M,Townsend,Massachusetts,24:40,132
+163,135,Madison Bovill,23,F,Tyngsboro,Massachusetts,24:42,31
+164,126,Shaun Vacher,41,M,NASHUA,New Hampshire,24:42,133
+165,128,Felicity Vacher,13,F,NASHUA,New Hampshire,24:50,32
+166,1044,Cassidy Treanor,28,F,Boston,Massachusetts,24:57,33
+167,826,Dana Boudreau,50,M,HUDSON,New Hampshire,24:58,134
+168,824,Paige Boudreau,19,F,HUDSON,New Hampshire,24:58,34
+169,420,Brandon DiGregorio,27,M,SOMERVILLE,Massachusetts,24:59,135
+170,1045,Jonathan Zalman,28,M,Brookline,Massachusetts,25:01,136
+171,1053,Michael Lenoch,65,M,NASHUA,New Hampshire,25:01,137
+172,1012,Tyler Doveno,28,M,Nashua,New Hampshire,25:02,138
+173,372,Nicholas Ryan,29,M,Nashua,New Hampshire,25:02,139
+174,1205,Jim McMahon,51,M,Nashua,New Hampshire,25:05,140
+175,738,Lydia Mathson,23,F,Nashua,New Hampshire,25:05,35
+176,1206,Brendan McMahom,21,M,Nashua,New Hampshire,25:07,141
+177,217,Tyler Spinney,15,M,NASHUA,New Hampshire,25:08,142
+178,688,Nicole McMullen,38,F,DUNSTABLE,Massachusetts,25:11,36
+179,964,GINA JOUBERT,61,F,MERRIMACK,New Hampshire,25:12,37
+180,820,Emma Melo,14,F,Hudson,New Hampshire,25:13,38
+181,380,Lily Vogel,22,F,Hollis,New Hampshire,25:15,39
+182,348,Kristen Kosiba,51,F,Dunstable,Massachusetts,25:19,40
+183,764,Tommy Wickham,26,M,BELMONT,Massachusetts,25:21,143
+184,621,Ruth Givens,30,F,LOWELL,Massachusetts,25:25,41
+185,414,Michael DuVarney,45,M,NASHUA,New Hampshire,25:27,144
+186,599,Adam Varley,46,M,Nashua,New Hampshire,25:27,145
+187,1129,Maria Zielinski,23,F,HUDSON,New Hampshire,25:30,42
+188,454,Gavin Knudsen,19,M,Brookline,New Hampshire,25:31,146
+189,1050,Luke Hanson,22,M,Rochester,Massachusetts,25:31,147
+190,261,Carrie Mulligan,60,F,Nashua,New Hampshire,25:33,43
+191,216,Logan Spinney,12,M,NASHUA,New Hampshire,25:33,148
+192,132,Dan Hickey,44,M,Nashua,New Hampshire,25:33,149
+193,1100,Caiden Doherty,16,M,Nashua,New Hampshire,25:34,150
+194,501,Chad Carlton,50,M,Merrimack,New Hampshire,25:36,151
+195,791,Taylor Knapp,23,F,GOFFSTOWN,New Hampshire,25:38,44
+196,835,Aedan Pickett,21,M,NASHUA,New Hampshire,25:39,152
+197,836,Andrew Frye,20,M,NASHUA,New Hampshire,25:39,153
+198,1083,Nicole Mitchell,23,F,Nashua,New Hampshire,25:39,45
+199,613,Mei Li,36,F,NASHUA,New Hampshire,25:39,46
+200,59,Laura Hohenstein,26,F,West Hartford,Connecticut,25:40,47
+201,60,Kristin Hohenstein,25,F,Chelmsford,Massachusetts,25:41,48
+202,1035,Alejandro Ochoa,21,M,Nashua,New Hampshire,25:44,154
+203,644,Brandon Byrd,32,M,NASHUA,New Hampshire,25:44,155
+204,349,Annabelle Shreve,17,F,Dunstable,Massachusetts,25:45,49
+205,378,Ryan Vogel,20,M,Hollis,New Hampshire,25:45,156
+206,597,Meghan Weldon,30,F,Tyngsboro,Massachusetts,25:46,50
+207,739,Lillian Jones,14,F,TYNGSBORO,Massachusetts,25:46,51
+208,963,Ashleigh Matsis,23,F,Milford,New Hampshire,25:47,52
+209,1027,Andy Dwyer,29,M,Nashua,New Hampshire,25:47,157
+210,1028,Joe Dolan,30,M,Nashua,New Hampshire,25:48,158
+211,814,Samantha Hill,14,F,Merrimack,New Hampshire,25:48,53
+212,961,Meredith Dargin,14,F,Nashua,New Hampshire,25:49,54
+213,940,Edmond White,49,M,Nashua,New Hampshire,25:49,159
+214,1034,Andres Ochoa,44,M,Hudson,New Hampshire,25:49,160
+215,1056,Margaret Gregoire,11,F,North Chelmsford,Massachusetts,25:51,55
+216,237,Teddie Ranslow,36,M,NISKAYUNA,New York,25:52,161
+217,356,Michael Mutnansky,44,M,North Chelmsford,Massachusetts,25:55,162
+218,783,Stella Jones,14,F,TYNGSBORO,Massachusetts,25:58,56
+219,527,Colin Ackerman,11,M,Nashua,New Hampshire,25:58,163
+220,611,Logan Connery,14,F,Tyngsboro,Massachusetts,26:00,57
+221,1143,Aaron DeCarteret,26,M,Nashua,New Hampshire,26:00,164
+222,1126,Jeff Whelan,47,M,Townsend,Massachusetts,26:00,165
+223,364,Kinley Melanson,12,F,Hudson,New Hampshire,26:00,58
+224,803,Nicholas Kutschke,19,M,NASHUA,New Hampshire,26:00,166
+225,133,Sophia Hickey,16,F,Nashua,New Hampshire,26:01,59
+226,134,Mason Hickey,14,M,Nashua,New Hampshire,26:02,167
+227,526,Kelsey Ackerman,16,F,Nashua,New Hampshire,26:03,60
+228,699,Tavyon Moore,15,M,NASHUA,New Hampshire,26:04,168
+229,281,Javier Chaquet,15,M,Nashua,New Hampshire,26:05,169
+230,147,Eric BAUER,14,M,Brookline,New Hampshire,26:06,170
+231,546,Kiley Obrien,22,F,NASHUA,New Hampshire,26:06,61
+232,292,Max Kopicko,14,M,Nashua,New Hampshire,26:08,171
+233,982,Jonathan Piranian,22,M,Nashua,New Hampshire,26:08,172
+234,807,Margaret Nalen,19,F,NASHUA,New Hampshire,26:10,62
+235,530,Mason Escobar,14,M,HOLLIS,New Hampshire,26:11,173
+236,904,Sean Zavagnin,10,M,Chelmsford,Massachusetts,26:13,174
+237,782,Calla Kutschke,19,F,NASHUA,New Hampshire,26:13,63
+238,482,Isabella Mrozek,40,F,NASHUA,New Hampshire,26:13,64
+239,428,John Erik Strom,43,M,Nashua,New Hampshire,26:14,175
+240,810,Caitlin Shepard,38,F,NASHUA,New Hampshire,26:16,65
+241,608,Tristan Husby,37,M,NASHUA,New Hampshire,26:17,176
+242,632,Lucas Sayers,26,M,Lowell,Massachusetts,26:19,177
+243,1122,Callum Carlson,14,M,Hollis,New Hampshire,26:22,178
+244,991,Kevin Staffin,47,M,Westford,Massachusetts,26:22,179
+245,601,Aidan Stevens,19,M,Nashua,New Hampshire,26:23,180
+246,120,Molly Yang,28,F,HOLLIS,New Hampshire,26:25,66
+247,1121,Martha Carlson,53,F,Hollis,New Hampshire,26:25,67
+248,1118,Shannon Joyce,27,F,Nashua,New Hampshire,26:25,68
+249,1021,Jacob Dieffenbacher,11,M,HOLLIS,New Hampshire,26:26,181
+250,903,Molly McMahon,44,F,Chelmsford,Massachusetts,26:27,69
+251,692,Keith Levesque,49,M,Hollis,New Hampshire,26:27,182
+252,788,Joyce Liang,31,F,Merrimack,New Hampshire,26:32,70
+253,327,Stephen Kubiatowski,58,M,Louisville,Kentucky,26:35,183
+254,1193,Tomas Anderson,19,M,Hollis,New Hampshire,26:37,184
+255,1192,John Anderson,24,M,Hollis,New Hampshire,26:37,185
+256,547,Kevin Obrien,24,M,NASHUA,New Hampshire,26:37,186
+257,1194,Jeannette Anderson,58,F,New York,New York,26:38,71
+258,21,Jack Krulikowski,17,M,NASHUA,New Hampshire,26:41,187
+259,438,Sean ODonnell,32,M,Richmond Hill,Georgia,26:42,188
+260,149,Katherine BAUER,18,F,Brookline,New Hampshire,26:44,72
+261,528,Courtney Rosala,28,F,Nashua,New Hampshire,26:46,73
+262,1141,Walter Cotito,37,M,Nashua,New Hampshire,26:46,189
+263,127,Erika Vacher,40,F,NASHUA,New Hampshire,26:47,74
+264,1031,Danielle Le,23,F,Tyngsboro,Massachusetts,26:47,75
+265,495,Rebecca Ide,24,F,HOLLIS,New Hampshire,26:47,76
+266,494,Beth Ide,56,F,HOLLIS,New Hampshire,26:48,77
+267,1134,Jackson Cobb,22,M,Groton,Connecticut,26:48,190
+268,518,Gabrielle Oconnor,18,F,NASHUA,New Hampshire,26:49,78
+269,5,Christopher Lundquist,52,M,NASHUA,New Hampshire,26:50,191
+270,1055,Brooke Baker,23,F,Pepperell,Massachusetts,26:50,79
+271,1059,Katie Perry,18,F,Nashua,New Hampshire,26:51,80
+272,262,Matt Newton,32,M,Portsmouth,New Hampshire,26:53,192
+273,91,Trevor Cancilla,25,M,TYNGSBORO,Massachusetts,26:54,193
+274,241,Jack Chai,29,M,New York,New York,26:56,194
+275,1004,Brenden LaForest,23,M,NEWTON U F,Massachusetts,26:57,195
+276,757,Paul Casey,49,M,Nashua,New Hampshire,26:59,196
+277,1139,Dayana Cotito,14,F,Nashua,New Hampshire,27:01,81
+278,988,Kelly Aschbrenner,49,F,NASHUA,New Hampshire,27:01,82
+279,343,Owen McNally,58,M,NASHUA,New Hampshire,27:03,197
+280,721,Michael Hanahoe,61,M,EDEN PRAIRIE,Minnesota,27:04,198
+281,58,Carl Hohenstein,58,M,Chelmsford,Massachusetts,27:07,199
+282,751,Madelyn Tino,14,F,Nashua,New Hampshire,27:09,83
+283,776,Rosalie Clark,14,F,Nashua,New Hampshire,27:09,84
+284,602,Alan Dillaby,43,M,Nashua,New Hampshire,27:12,200
+285,793,Elise Broadhurst,16,F,Brookline,New Hampshire,27:12,85
+286,571,Amelia Seagle,14,F,Nashua,New Hampshire,27:12,86
+287,463,Joe O'Shea,33,M,Nashua,New Hampshire,27:22,201
+288,569,James Scanlon,40,M,Westford,Massachusetts,27:23,202
+289,473,Christopher Darbe,17,M,HUDSON,New Hampshire,27:23,203
+290,89,Earl Mason,62,M,TYNGSBORO,Massachusetts,27:24,204
+291,347,Aidan Courtney,15,M,Dunstable,Massachusetts,27:30,205
+292,584,Dan Paton,40,M,Nashua,New Hampshire,27:30,206
+293,779,Greig Costantino,53,M,West Rutland,Vermont,27:31,207
+294,925,David Boudreau,53,M,NASHUA,New Hampshire,27:33,208
+295,888,Taylor Barry,18,F,Nashua,New Hampshire,27:33,87
+296,839,Kaitlyn Frye,19,F,Nashua,New Hampshire,27:35,88
+297,568,Tiffany Scanlon,38,F,Westford,Massachusetts,27:35,89
+298,994,Jacob Pacheco,23,M,Merrimack,New Hampshire,27:35,209
+299,1073,Anubhav Darisi,24,M,Nashua,New Hampshire,27:36,210
+300,1058,Chris Gregoire,46,M,North Chelmsford,Massachusetts,27:36,211
+301,957,David Zion,61,M,Carlisle,Massachusetts,27:40,212
+302,1015,Gregory Katsohis,62,M,Hudson,New Hampshire,27:40,213
+303,79,Doug Fischer,47,M,NASHUA,New Hampshire,27:41,214
+304,1086,Joseph Grant,32,M,Nashua,New Hampshire,27:42,215
+305,437,Mitchell Shetter,34,M,NEW YORK,New York,27:43,216
+306,1013,Hailey Barker,19,F,Hudson,New Hampshire,27:43,90
+307,273,Brian Poznanski,35,M,Burlington,Massachusetts,27:44,217
+308,876,Brian Janiga,65,M,Ellington,Connecticut,27:44,218
+309,1110,Jessica Read,42,F,Lunenburg,Massachusetts,27:45,91
+310,489,Cohen Matthews,15,M,NASHUA,New Hampshire,27:46,219
+311,662,Amy Simberg,45,F,HUDSON,New Hampshire,27:47,92
+312,8,Erika Harley,52,F,Lexington,South Carolina,27:47,93
+313,972,Kathie McCarthy,56,F,NEWTON U F,Massachusetts,27:50,94
+314,1210,Mary Nelson,35,F,Salem,Massachusetts,27:52,95
+315,1102,Craig Dean,33,M,Washington,District of Columbia,27:53,220
+316,1128,PIOTR ZIELINSKI,56,M,HUDSON,New Hampshire,27:54,221
+317,802,Robert Shepard,39,M,NASHUA,New Hampshire,27:54,222
+318,1095,Lauren Scott,35,F,Washington,District of Columbia,27:57,96
+319,351,John Zhang,28,M,Nashua,New Hampshire,27:58,223
+320,861,Owen Varley,16,M,Nashua,New Hampshire,28:05,224
+321,728,Kjell Nordstrom,32,M,MILFORD,New Hampshire,28:05,225
+322,392,Heather Gagnier,34,F,Nashua,New Hampshire,28:06,97
+323,1151,Michael Bacotti Jr,14,M,Londonderry,New Hampshire,28:06,226
+324,1060,Rob Dungan,39,M,Nashua,New Hampshire,28:10,227
+325,485,Eli Gagnon,14,M,NASHUA,New Hampshire,28:13,228
+326,24,Kyle Krulikowski,22,M,NASHUA,New Hampshire,28:13,229
+327,218,Heather Spinney,48,F,NASHUA,New Hampshire,28:15,98
+328,78,Kiera Fischer,15,F,NASHUA,New Hampshire,28:15,99
+329,404,Katelyn Pepin,22,F,Manchester,New Hampshire,28:18,100
+330,926,Madeleine Boudreau,19,F,NASHUA,New Hampshire,28:19,101
+331,402,Kaleigh Falk,32,F,Hudson,New Hampshire,28:20,102
+332,1131,Julianna Doore,0,F,Pelham,New Hampshire,28:21,103
+333,947,Bill Curran,54,M,NASHUA,New Hampshire,28:26,230
+334,969,Stephen De Montigny,37,M,HUDSON,New Hampshire,28:27,231
+335,1222,Adam Gutman,32,M,Nashua,New Hampshire,28:29,232
+336,443,Mike Zipparo,51,M,Cary,North Carolina,28:31,233
+337,1215,Adam Coe,28,M,Nashua,New Hampshire,28:31,234
+338,1199,Thomas Loghin,18,M,westford,Massachusetts,28:32,235
+339,1130,Colin Loghin,49,M,westford,Massachusetts,28:32,236
+340,1198,Nicholas Loghin,19,M,westford,Massachusetts,28:34,237
+341,1221,Dani Falk,32,F,Nashua,New Hampshire,28:34,104
+342,1036,Skyler Hewson,16,F,Nashua,New Hampshire,28:36,105
+343,112,Rosalie Neveu,15,F,NASHUA,New Hampshire,28:37,106
+344,425,Grace Landry,25,F,Cambridge,Massachusetts,28:37,107
+345,308,Kristof Bencze,20,M,Nashua,New Hampshire,28:38,238
+346,535,Samantha Kirkman,31,F,HOLLIS,New Hampshire,28:39,108
+347,981,Matthew King,29,M,Marlborough,Massachusetts,28:39,239
+348,647,Michael Paisner,44,M,Nashua,New Hampshire,28:39,240
+349,1033,Samantha Holder,28,F,South Windsor,Connecticut,28:40,109
+350,1032,Thomas Carlisle,26,M,South Windsor,Connecticut,28:40,241
+351,923,Felix Yang,23,M,HOLLIS,New Hampshire,28:42,242
+352,415,Michael McDonough,45,M,Nashua,New Hampshire,28:43,243
+353,922,Zifan Yang,32,M,SOMERVILLE,Massachusetts,28:43,244
+354,525,Maddy Leonard,14,F,Hollis,New Hampshire,28:46,110
+355,87,Kendall McCarthy,22,F,Hudson,New Hampshire,28:47,111
+356,924,Jeannie Zheng,32,F,SOMERVILLE,Massachusetts,28:48,112
+357,373,Madison Ryan,26,F,Boston,Massachusetts,28:49,113
+358,1051,Nicholas Currier,19,M,Nashua,New Hampshire,28:49,245
+359,685,Nathan Braley,42,M,HOLLIS,New Hampshire,28:50,246
+360,539,Kethan Fitzpatrick,11,M,Nashua,New Hampshire,28:52,247
+361,1112,Bodie Hoaglund,14,M,Lunenburg,Massachusetts,28:53,248
+362,758,Jessica Jean,45,F,Nashua,New Hampshire,28:54,114
+363,1064,Fiona Kenney,17,F,Pelham,New Hampshire,28:55,115
+364,590,Genevieve Guertin,21,F,Nashua,New Hampshire,28:56,116
+365,371,Cassandra Nicolosi,28,F,Nashua,New Hampshire,28:57,117
+366,726,John Sullivan,55,M,Nashua,New Hampshire,28:58,249
+367,800,Kyle Fisher,24,M,NASHUA,New Hampshire,28:59,250
+368,453,Angela Knudsen,47,F,Brookline,New Hampshire,28:59,118
+369,966,Bailey Ruhm,26,F,Hollis,New Hampshire,29:00,119
+370,735,will naser,60,M,MILFORD,New Hampshire,29:00,251
+371,161,Amanda Becotte,29,F,TYNGSBORO,Massachusetts,29:03,120
+372,157,Jiaxiang Xia,54,M,Nashua,New Hampshire,29:03,252
+373,1158,Ryan Lustyik,27,M,Nashua,New Hampshire,29:04,253
+374,706,Jackson Youtz,16,M,ST AUGUSTINE,Florida,29:04,254
+375,144,Azaad Raja,15,M,Nashua,New Hampshire,29:05,255
+376,50,Michelle Landry,39,F,HOLLIS,New Hampshire,29:05,121
+377,33,Colin Sewade,19,M,Nashua,New Hampshire,29:06,256
+378,449,Andreas Kotsironis,23,M,DRACUT,Massachusetts,29:09,257
+379,315,Lindsay Lozeau,34,F,TYNGSBORO,Massachusetts,29:09,122
+380,236,Ashley Ranslow,37,F,NISKAYUNA,New York,29:09,123
+381,1142,Stephanie Dolloff,39,F,Nashua,New Hampshire,29:10,124
+382,1225,Lauren Burgess,25,F,Shirley,Massachusetts,29:11,125
+383,719,Erin Hanahoe,29,F,CAMBRIDGE,Massachusetts,29:12,126
+384,833,AJ Timmins,13,M,Groton,Massachusetts,29:13,258
+385,795,Morgan Broadhurst,20,F,Brookline,New Hampshire,29:15,127
+386,40,Nathan Reel,51,M,NASHUA,New Hampshire,29:16,259
+387,39,Kenny Reel,19,M,NASHUA,New Hampshire,29:16,260
+388,648,Eliot Paisner,48,M,Milton,New Hampshire,29:17,261
+389,451,Meghan Conway,21,F,NASHUA,New Hampshire,29:17,128
+390,798,MacKenze Taylor,16,F,Mendon,Vermont,29:17,129
+391,452,Grace Jones,21,F,Nashua,New Hampshire,29:17,130
+392,773,Eric Bragg,20,M,Pepperell,Massachusetts,29:18,262
+393,772,Andrew Bragg,55,M,Pepperell,Massachusetts,29:18,263
+394,143,Durga Raja,21,F,NASHUA,New Hampshire,29:20,131
+395,574,Siobhan Kemezys,51,F,NASHUA,New Hampshire,29:21,132
+396,657,Trey Hartigan,18,M,Tyngsboro,Massachusetts,29:22,264
+397,1208,Victoriana Winter,27,F,Hudson,New Hampshire,29:23,133
+398,687,Ben Bouchard,38,M,Nashua,New Hampshire,29:26,265
+399,26,Elizabeth Scott,46,F,Hollis,New Hampshire,29:28,134
+400,271,Jesse Coyle,37,M,Chicago,Illinois,29:30,266
+401,1197,Alexander Akbarian,17,M,Scarsdale,New York,29:30,267
+402,406,Noah Goodman,20,M,Nashua,New Hampshire,29:31,268
+403,780,Kasandra Costantino,43,F,West Rutland,Vermont,29:32,135
+404,119,Ryan Yang,20,M,HOLLIS,New Hampshire,29:33,269
+405,62,Patrick Nelson,56,M,Nashua,New Hampshire,29:35,270
+406,624,Janine D'Eon,49,F,PEPPERELL,Massachusetts,29:37,136
+407,503,Ruth Hinde,56,F,NASHUA,New Hampshire,29:40,137
+408,753,Judie Fisher,60,F,NASHUA,New Hampshire,29:42,138
+409,156,Fangwen Xia,25,F,Nashua,New Hampshire,29:42,139
+410,878,Mitchell Cruise,31,M,Pepperell,Massachusetts,29:44,271
+411,967,Heather Tallman Ruhm,60,F,Hollis,New Hampshire,29:44,140
+412,61,Peter Hess,65,M,NASHUA,New Hampshire,29:45,272
+413,537,DAVID BELANGER,62,M,Hollis,New Hampshire,29:46,273
+414,497,Mike Golding,50,M,Forest Hills,New York,29:48,274
+415,1145,John Yostpille,31,M,Denville,New Jersey,29:49,275
+416,472,Lita Darbe,49,F,Charlotte,North Carolina,29:50,141
+417,704,Megan Holmes,41,F,Nashua,New Hampshire,29:50,142
+418,990,Christine Staffin,45,F,Westford,Massachusetts,29:51,143
+419,101,Sara Moran,24,F,Tyngsboro,Massachusetts,29:51,144
+420,1078,Marcus Letizio,11,M,Windham,New Hampshire,29:52,276
+421,83,August Schneider,11,M,Nashua,New Hampshire,29:54,277
+422,1191,Sofia Zielinski,18,F,HUDSON,New Hampshire,29:55,145
+423,1190,Anna Zielinska,54,F,HUDSON,New Hampshire,29:55,146
+424,1098,Siddhanth Srivastava,31,M,Nashua,New Hampshire,29:56,278
+425,1085,Jeremy Bridge,24,M,Nashua,New Hampshire,29:57,279
+426,615,Ingrid Havron,26,F,Merrimack,New Hampshire,29:57,147
+427,1146,Ciara Yostpille,32,F,Denville,New Jersey,29:58,148
+428,770,Olivia Prowker,14,F,NASHUA,New Hampshire,29:59,149
+429,1066,Colton Munroe,14,M,Nashua,New Hampshire,30:02,280
+430,324,Cheryl Meesig,46,F,Nashua,New Hampshire,30:02,150
+431,1214,Sarah Witta,17,F,Nashua,New Hampshire,30:02,151
+432,325,Alex Meesig,21,M,Nashua,New Hampshire,30:03,281
+433,595,Megan Martel,38,F,BEDFORD,New Hampshire,30:05,152
+434,946,Kylie Cosgrove,19,F,Nashua,New Hampshire,30:06,153
+435,206,RAYMOND JONCAS,56,M,Minneapolis,Minnesota,30:06,282
+436,238,Jo-Ann Ranslow,66,F,PEPPERELL,Massachusetts,30:10,154
+437,289,Jennifer Ruwisch,37,F,Nashua,New Hampshire,30:12,155
+438,1123,Anika Carlson,17,F,Hollis,New Hampshire,30:12,156
+439,868,Natalie Burgess,20,F,Nashua,New Hampshire,30:14,157
+440,536,Jack Belanger,26,M,Hollis,New Hampshire,30:16,283
+441,531,Evie Escobar,12,F,HOLLIS,New Hampshire,30:17,158
+442,389,MaryLu Klum,62,F,HOLLIS,New Hampshire,30:18,159
+443,573,Gabriel Buxton,22,M,NASHUA,New Hampshire,30:19,284
+444,1096,Nathan Tejaraja,36,M,Nashua,New Hampshire,30:20,285
+445,816,David Stankard,47,M,Oakland,New Jersey,30:21,286
+446,46,Chris Giardina,55,M,TYNGSBORO,Massachusetts,30:23,287
+447,917,Christina Pelletier,26,F,Sterling,Virginia,30:23,160
+448,918,John Fritz,27,M,Sterling,Virginia,30:26,288
+449,604,Sharon Burge,45,F,Nashua,New Hampshire,30:28,161
+450,614,Heidi Havron,58,F,Merrimack,New Hampshire,30:28,162
+451,847,Lindsay Riley,24,F,Tyngsboro,Massachusetts,30:28,163
+452,583,Alyssa Paton,37,F,Nashua,New Hampshire,30:29,164
+453,1062,Lily Gouveia,17,F,Pepperell,Massachusetts,30:30,165
+454,848,Catie Riley,26,F,Tyngsboro,Massachusetts,30:31,166
+455,683,Katie Bishop,37,F,NEW YORK,New York,30:34,167
+456,714,Shu Grosso,20,F,MERRIMACK,New Hampshire,30:35,168
+457,137,Kelly Hyde,51,F,Nashua,New Hampshire,30:38,169
+458,592,Leah Rose,10,F,NASHUA,New Hampshire,30:38,170
+459,256,Lindsay Hult,21,F,Nashua,New Hampshire,30:38,171
+460,496,Kristen Prinzo,42,F,Forest Hills,New York,30:38,172
+461,333,Dan Scarpati,47,M,NASHUA,New Hampshire,30:44,289
+462,1081,David Mitchell,55,M,Nashua,New Hampshire,30:48,290
+463,605,Jennifer Penn,37,F,HOLLIS,New Hampshire,30:49,173
+464,180,benjamin delikat,33,M,CAMBRIDGE,Massachusetts,30:49,291
+465,131,Devon Greer,29,M,Nashua,New Hampshire,30:50,292
+466,181,donald delikat,73,M,CHELMSFORD,Massachusetts,30:51,293
+467,730,Aimee Lilly,57,F,Dunstable,Massachusetts,30:52,174
+468,570,Crystal Seagle,47,F,Nashua,New Hampshire,30:53,175
+469,734,Megan Driscoll,25,F,Jolo,West Virginia,30:53,176
+470,329,Jim Tall,61,M,Nashua,New Hampshire,30:55,294
+471,422,Gabriella Desjardins,14,F,NashuaNashua,New Hampshire,30:57,177
+472,760,Anja Nordstrom,29,F,WALTHAM,Massachusetts,30:58,178
+473,515,Aidan Oconnor,16,M,NASHUA,New Hampshire,30:58,295
+474,1216,Lizzy Webber,27,F,Nashua,New Hampshire,30:58,179
+475,950,Fiona Curran,25,F,Newmarket,New Hampshire,31:01,180
+476,623,Jodi Marchowsky,48,F,Jersey City,New Jersey,31:04,181
+477,1108,Jonathan Stockton,38,M,NASHUA,New Hampshire,31:08,296
+478,90,Brandon Cancilla,22,M,TYNGSBORO,Massachusetts,31:09,297
+479,829,Eric Mohan,54,M,PELHAM,New Hampshire,31:23,298
+480,130,Amelia Fallon,28,F,Nashua,New Hampshire,31:23,182
+481,375,Eden goodman,18,F,Nashua,New Hampshire,31:23,183
+482,374,Zoe Goodman,22,F,Nashua,New Hampshire,31:23,184
+483,511,John Bailey,11,M,Lowell,Massachusetts,31:23,299
+484,737,Leslie Mathson,53,F,Nashua,New Hampshire,31:24,185
+485,500,Paul Linnehan,60,M,HUDSON,New Hampshire,31:27,300
+486,274,Emily Poznanski,28,F,Burlington,Massachusetts,31:28,186
+487,359,Maggie Nelson,18,F,NASHUA,New Hampshire,31:29,187
+488,1177,Frankie Miethe,40,M,Tewksbury,Massachusetts,31:31,301
+489,607,Heather Mead,39,F,HOLLIS,New Hampshire,31:33,188
+490,534,Alec Kirkman,31,M,HOLLIS,New Hampshire,31:34,302
+491,436,Shannon Linnehan,30,F,WESTBROOK,Maine,31:34,189
+492,435,Grace Linnehan,26,F,NEW YORK,New York,31:34,190
+493,944,Emma Hibbert,24,F,Roxbury Crossing,Massachusetts,31:36,191
+494,439,Brody Smith,30,M,WESTBROOK,Maine,31:36,303
+495,720,Kathleen Hanahoe,60,F,EDEN PRAIRIE,Minnesota,31:36,192
+496,746,Noah Vaughan,23,M,GOFFSTOWN,New Hampshire,31:36,304
+497,207,Michelle Joncas,56,F,Minneapolis,Minnesota,31:37,193
+498,879,Natalie Howes,27,F,Nashua,New Hampshire,31:38,194
+499,1156,Lilly King,24,F,Bedford,New Hampshire,31:40,195
+500,259,Ella Zeman,15,F,Nashua,New Hampshire,31:42,196
+501,208,Lukas Kovanda,23,M,Minneapolis,Minnesota,31:43,305
+502,804,Alex Kutschke,49,M,NASHUA,New Hampshire,31:43,306
+503,841,Therese Ern,51,F,OCEAN GROVE,New Jersey,31:43,197
+504,385,Laura Ducharme,13,F,Nashua,New Hampshire,31:44,198
+505,382,Abby Bozek,13,F,Nashua,New Hampshire,31:44,199
+506,752,John Fisher,62,M,NASHUA,New Hampshire,31:45,307
+507,346,Jack Courtney,15,M,Dunstable,Massachusetts,31:45,308
+508,524,Hayden St.Germain,11,F,Nashua,New Hampshire,31:47,200
+509,400,jack caldwell,62,M,DRACUT,Massachusetts,31:47,309
+510,954,Patrizia Kinnane,15,F,Westford,Massachusetts,31:49,201
+511,423,Conner Erickson,24,M,Nashua,New Hampshire,31:49,310
+512,996,Edward Sullivan,53,M,Nashua,New Hampshire,31:51,311
+513,394,Katie Downey,52,F,MONROE,Georgia,31:52,202
+514,675,Gavin Thibault,7,M,GROTON,Massachusetts,31:58,312
+515,1065,Federico Pereyra,42,M,Nashua,New Hampshire,32:00,313
+516,523,Michelle St.Germain,40,F,Nashua,New Hampshire,32:03,203
+517,769,Kaelyn Prowker,14,F,NASHUA,New Hampshire,32:05,204
+518,962,Beth Dargin,49,F,Nashua,New Hampshire,32:06,205
+519,958,Grace Catalanotti,23,F,Nashua,New Hampshire,32:07,206
+520,1149,Michael Bacotti Sr,45,M,Londonderry,New Hampshire,32:07,314
+521,591,Aubrey Rose,14,F,NASHUA,New Hampshire,32:09,207
+522,1080,Danielle Trani,30,F,Waltham,Massachusetts,32:09,208
+523,357,Carter Mutnansky,11,M,North Chelmsford,Massachusetts,32:10,315
+524,505,Ethan Kraus,27,M,Nashua,New Hampshire,32:12,316
+525,578,Maggie Noferi,14,F,Dunstable,Massachusetts,32:14,209
+526,538,Andrew Gilson,29,M,Bedford,New Hampshire,32:14,317
+527,980,Alyssa King,30,F,Lincoln,Massachusetts,32:15,210
+528,1077,David Hediger,48,M,Minot,Maine,32:15,318
+529,1075,Amy Hediger,46,F,Minot,Maine,32:16,211
+530,1070,Joanne McCole,51,F,Brookline,New Hampshire,32:18,212
+531,673,Raymond Thibault,49,M,GROTON,Massachusetts,32:18,319
+532,178,Carolyn Bourque,57,F,NASHUA,New Hampshire,32:23,213
+533,1067,Addie Munroe,16,F,NASHUA,New Hampshire,32:24,214
+534,902,Barbara Hawkins,56,F,NASHUA,New Hampshire,32:26,215
+535,336,Sarah Barry,12,F,NASHUA,New Hampshire,32:26,216
+536,96,John Hosking,48,M,Hollis,New Hampshire,32:30,320
+537,729,BRIAN CRAWFORD,66,M,NASHUA,New Hampshire,32:31,321
+538,552,Susan Kim,61,F,Chelsea,Vermont,32:32,217
+539,479,Marie McNamara,48,F,PEPPERELL,Massachusetts,32:32,218
+540,1092,Bill Yabroudy,56,M,Coventry,Rhode Island,32:33,322
+541,1091,Morgan Pike,30,F,Nashville,Tennessee,32:33,219
+542,1211,Benjamin Porell,28,M,DRACUT,Massachusetts,32:34,323
+543,1063,Megan Gouveia,48,F,Pepperell,Massachusetts,32:36,220
+544,860,RJ Thieneman,38,M,Altadena,California,32:36,324
+545,867,Camden Burgess,19,M,Nashua,New Hampshire,32:36,325
+546,268,Dan ONeil,50,M,Nashua,New Hampshire,32:41,326
+547,1187,Jillian Ariola,18,F,Sykesville,Maryland,32:41,221
+548,919,Jules DiNicola,43,F,Dunstable,Massachusetts,32:43,222
+549,880,Michelle Beck,48,F,Nashua,New Hampshire,32:43,223
+550,920,Timothy DiNicola,47,M,Dunstable,Massachusetts,32:43,327
+551,47,Jennifer Giardina,55,F,TYNGSBORO,Massachusetts,32:45,224
+552,340,Lila Saad,13,F,NASHUA,New Hampshire,32:45,225
+553,631,Jeremy Sayers,30,M,Lowell,Massachusetts,32:46,328
+554,587,Chris Marrello,27,M,Londonderry,New Hampshire,32:49,329
+555,586,Holly Gaudet,27,F,NASHUA,New Hampshire,32:49,226
+556,743,Susan Angel,52,F,Nashua,New Hampshire,32:50,227
+557,338,Emily Barry,15,F,NASHUA,New Hampshire,32:53,228
+558,892,Olivia Buskey,22,F,NASHUA,New Hampshire,32:54,229
+559,212,Shannon McLaren,30,F,PEPPERELL,Massachusetts,32:55,230
+560,220,David Ogden,68,M,Tyngsboro,Massachusetts,32:56,330
+561,211,Caleigh McLaren,25,F,PEPPERELL,Massachusetts,32:56,231
+562,849,Michelle Riley,53,F,Tyngsboro,Massachusetts,32:56,232
+563,221,Kelly Doherty,46,F,Concord,Massachusetts,32:57,233
+564,850,Tim Riley,57,M,Tyngsboro,Massachusetts,32:57,331
+565,937,Libby Kate Klein,13,F,Nashua,New Hampshire,32:57,234
+566,698,Arden Below,20,F,Kimberling City,Missouri,32:57,235
+567,210,Stephen McLaren,61,M,PEPPERELL,Massachusetts,32:57,332
+568,936,Amelia rivers,12,F,Manchester,New Hampshire,32:58,236
+569,921,Miles DiNicola,8,M,Dunstable,Massachusetts,32:58,333
+570,560,Katelyn Pendarvis,38,F,Nashua,New Hampshire,32:58,237
+571,214,Julie-Ann Deysel,24,F,BROOKLYN,New York,32:59,238
+572,76,Alex Parker,14,M,NASHUA,New Hampshire,32:59,334
+573,672,Keely Thibault,38,F,GROTON,Massachusetts,32:59,239
+574,548,Tracy Avard,55,F,NASHUA,New Hampshire,33:00,240
+575,1213,Jassir Witta,57,M,Nashua,New Hampshire,33:01,335
+576,1090,Laurie Dupuis,56,F,Coventry,Rhode Island,33:02,241
+577,391,Byron Telage,62,M,Nashua,New Hampshire,33:03,336
+578,242,Rylee Marko,18,F,TYNGSBORO,Massachusetts,33:03,242
+579,243,Kelley Marko,54,F,TYNGSBORO,Massachusetts,33:03,243
+580,519,Brady Gleason,20,M,NASHUA,New Hampshire,33:04,337
+581,486,Alexander Peters,28,M,NASHUA,New Hampshire,33:06,338
+582,1183,Kurt Hamilton,35,M,Nashua,New Hampshire,33:06,339
+583,487,Samantha Peters,29,F,NASHUA,New Hampshire,33:07,244
+584,20,Emma Chase,21,F,PEPPERELL,Massachusetts,33:09,245
+585,17,Julia Chase,19,F,PEPPERELL,Massachusetts,33:09,246
+586,585,Cecilia Toner,24,F,Nashua,New Hampshire,33:11,247
+587,1093,Forrest Pike,31,M,Nashville,Tennessee,33:12,340
+588,363,David Gosselin,41,M,Nashua,New Hampshire,33:12,341
+589,643,Danielle Szczygielski,25,F,Nashua,New Hampshire,33:12,248
+590,910,James Moore,38,M,Nashua,New Hampshire,33:18,342
+591,708,Craig Schuh,40,M,Hollis,New Hampshire,33:20,343
+592,707,Danielle Schuh,42,F,Hollis,New Hampshire,33:20,249
+593,304,Michiko Maddock,55,F,NASHUA,New Hampshire,33:21,250
+594,302,Jeffrey Maddock,19,M,NASHUA,New Hampshire,33:21,344
+595,136,Kenneth Bovill,48,M,Merrimack,New Hampshire,33:27,345
+596,645,Jodi Hawkins,44,F,Hudson,New Hampshire,33:28,251
+597,1101,Declan Doherty,9,M,Nashua,New Hampshire,33:29,346
+598,386,Pam Nardo,53,F,HUDSON,New Hampshire,33:30,252
+599,248,Lisa LaRiviere,59,F,DUNSTABLE,Massachusetts,33:31,253
+600,204,Jhanelle Thomas,17,F,NASHUA,New Hampshire,33:32,254
+601,205,Jhané Thomas,30,F,NASHUA,New Hampshire,33:34,255
+602,358,Jack Nelson,15,M,NASHUA,New Hampshire,33:34,347
+603,976,Daniel Frechette Jr,25,M,Nashua,New Hampshire,33:35,348
+604,1114,Grace Boll,16,F,Bedford,New Hampshire,33:42,256
+605,1115,Ella Sands,15,F,Bedford,New Hampshire,33:42,257
+606,541,Tim O'Shea,57,M,Pelham,New Hampshire,33:42,349
+607,540,Maisie O'Shea,24,F,Pelham,New Hampshire,33:42,258
+608,1068,Sarah Hardy,51,F,Dunstable,Massachusetts,33:43,259
+609,1195,Joy Kimball,50,F,Scarsdale,New York,33:44,260
+610,1135,Miranda Arena,28,F,Merrimack,New Hampshire,33:45,261
+611,975,Liam Rendall,28,M,Merrimack,New Hampshire,33:46,350
+612,749,Thomas Markley,49,M,NASHUA,New Hampshire,33:48,351
+613,572,Jason Paling,47,M,NASHUA,New Hampshire,33:49,352
+614,580,Iris Zhao,23,F,BOSTON,Massachusetts,33:50,262
+615,970,Melissa Yazir,40,F,Hollis,New Hampshire,33:52,263
+616,492,Rebecca Isbell,43,F,Tyngsborough,Massachusetts,33:53,264
+617,493,Bryn Rogers,44,F,Tyngsboro,Massachusetts,33:53,265
+618,263,Shannon Newton,33,F,Portsmouth,New Hampshire,33:54,266
+619,93,Ryan Dussault,16,M,HUDSON,New Hampshire,33:55,353
+620,781,Jesse MacMaster,45,F,Nashua,New Hampshire,34:02,267
+621,959,Kelly Ayotte,56,F,NASHUA,New Hampshire,34:04,268
+622,930,Steven Hooper,34,M,PEPPERELL,Massachusetts,34:11,354
+623,7,Auburn Harley,21,M,Hudson,New Hampshire,34:11,355
+624,1147,Adrianna Collier,17,F,Nashua,New Hampshire,34:13,269
+625,916,Brooklyn York,11,F,Nashua,New Hampshire,34:14,270
+626,102,Mary Nelis,23,F,Lowell,Massachusetts,34:14,271
+627,19,Joanna Chase,23,F,PEPPERELL,Massachusetts,34:16,272
+628,260,Abbey Champagne,38,F,Milford,New Hampshire,34:16,273
+629,198,Shawna Wood,37,F,PELHAM,New Hampshire,34:17,274
+630,265,Skylar Fraize,10,F,NASHUA,New Hampshire,34:17,275
+631,266,Julianne Fraize,47,F,NASHUA,New Hampshire,34:20,276
+632,1099,Rebecca Doherty,42,F,Nashua,New Hampshire,34:20,277
+633,1008,Emily Draeger,37,F,Hamden,Connecticut,34:22,278
+634,1009,James Wilhelmi,36,M,Hamden,Connecticut,34:22,356
+635,322,Scott Letzelter,54,M,CAPE CORAL,Florida,34:23,357
+636,326,Julia Ducharme,19,F,Nashua,New Hampshire,34:24,279
+637,1016,Deborah Katsohis,61,F,Hudson,New Hampshire,34:26,280
+638,1054,Sneha Prakash,21,F,Nashua,New Hampshire,34:32,281
+639,306,Andrew Moriarty,32,M,Nashua,New Hampshire,34:32,358
+640,307,Kristina Bencze,18,F,Nashua,New Hampshire,34:34,282
+641,661,Megan Chapski,28,F,Nashua,New Hampshire,34:35,283
+642,553,Thomas Zona,62,M,Chelsea,Vermont,34:36,359
+643,393,Molly Downey,24,F,MONROE,Georgia,34:37,284
+644,396,Philip Gotham,11,M,Nashua,New Hampshire,34:41,360
+645,914,Jamie Viveiros,45,F,Nashua,New Hampshire,34:42,285
+646,898,Joshua Nerney,28,M,Nashua,New Hampshire,34:45,361
+647,822,Anita Mudan,35,F,New York,New York,34:48,286
+648,915,Kelsa York,35,F,Nashua,New Hampshire,34:54,287
+649,287,Andrea Lynch,40,F,Nashua,New Hampshire,34:56,288
+650,654,Stephen Hartigan,52,M,Tyngsboro,Massachusetts,34:57,362
+651,288,Mark Crepeau,51,M,Nashua,New Hampshire,34:58,363
+652,857,Lauren Perez,31,F,Nashua,New Hampshire,34:58,289
+653,821,John Gleason,61,M,Nashua,New Hampshire,34:59,364
+654,600,Addison Varley,17,F,Nashua,New Hampshire,35:01,290
+655,598,Kendra Czernicki,30,F,Reading,Massachusetts,35:11,291
+656,249,Kim Dahlberg,52,F,Dunstable,Massachusetts,35:11,292
+657,622,Ann Wirtanen,65,F,GROTON,Massachusetts,35:28,293
+658,450,Elena Blatus,28,F,DRACUT,Massachusetts,35:31,294
+659,619,Thomas Wendel,66,M,NASHUA,New Hampshire,35:31,365
+660,1000,Tina Kollarics,47,F,Groton,Massachusetts,35:37,295
+661,712,Robert DiBella,63,M,NASHUA,New Hampshire,35:41,366
+662,713,Jeannette DiBella,62,F,NASHUA,New Hampshire,35:42,296
+663,642,Paul Poisson,73,M,Nashua,New Hampshire,35:44,367
+664,809,Julie Galonska,55,F,NASHUA,New Hampshire,35:50,297
+665,1223,Teagan White,26,F,Brookline,New Hampshire,35:55,298
+666,628,Alison Lilienfeld,29,F,Nashua,New Hampshire,35:55,299
+667,691,Julie O'Sullivan,38,F,NASHUA,New Hampshire,35:55,300
+668,1224,Tasha White,24,F,Brookline,New Hampshire,35:56,301
+669,360,Laura Nelson,44,F,NASHUA,New Hampshire,36:02,302
+670,303,Jim Maddock,60,M,NASHUA,New Hampshire,36:03,368
+671,1176,Kathleen Doucette Chisholm,69,F,Hollis,New Hampshire,36:05,303
+672,186,Austin Suchecki,18,M,NASHUA,New Hampshire,36:12,369
+673,188,Ryenne Giorgiana,18,F,NASHUA,New Hampshire,36:12,304
+674,655,Kelsey Hartigan,22,F,Tyngsboro,Massachusetts,36:14,305
+675,588,Abbey Rowe,23,F,Nashua,New Hampshire,36:14,306
+676,264,Nicole White,35,F,NASHUA,New Hampshire,36:14,307
+677,43,David Rich,39,M,Nashua,New Hampshire,36:21,370
+678,35,Liam Flaherty,10,M,Nashua,New Hampshire,36:22,371
+679,44,Evie Rich,10,F,Nashua,New Hampshire,36:22,308
+680,244,Christina Anderson,32,F,Nashua,New Hampshire,36:26,309
+681,37,Cate Flaherty,8,F,Nashua,New Hampshire,36:30,310
+682,1057,Monica Gregoire,45,F,North Chelmsford,Massachusetts,36:33,311
+683,370,Trace Winch,11,M,Milford,New Hampshire,36:35,372
+684,367,Aaron Winch,34,M,Milford,New Hampshire,36:36,373
+685,845,John Sholl,38,M,Nashua,New Hampshire,36:38,374
+686,499,Mary Linnehan,56,F,HUDSON,New Hampshire,36:39,312
+687,581,Rich Zhao,55,M,NASHUA,New Hampshire,36:42,375
+688,1061,Jackson Gouveia,14,M,Pepperell,Massachusetts,36:48,376
+689,953,Silvia Kinnane,54,F,Westford,Massachusetts,36:49,313
+690,240,Jennifer Tamposi,32,F,NASHUA,New Hampshire,36:49,314
+691,239,Douglas Tamposi,67,M,NASHUA,New Hampshire,36:50,377
+692,931,Meghan Martell,33,F,PEPPERELL,Massachusetts,36:50,315
+693,1127,Wendy Dech,29,F,Nashua,New Hampshire,36:51,316
+694,1014,Morgan Barker,24,F,Hudson,New Hampshire,36:53,317
+695,873,Eleanor Bueno,48,F,NASHUA,New Hampshire,36:54,318
+696,755,Noah Johnson,16,M,NASHUA,New Hampshire,36:54,378
+697,1161,Joey Nakka,20,M,Nashua,New Hampshire,36:57,379
+698,99,Jennifer Hosking,46,F,Hollis,New Hampshire,36:57,319
+699,761,Christopher Crawford,32,M,SILVER SPRING,Maryland,37:04,380
+700,123,Heather Montague,50,F,ANNAPOLIS,Maryland,37:06,320
+701,646,Abigayle Hawkins,14,F,Hudson,New Hampshire,37:07,321
+702,768,Erin Prowker,35,F,NASHUA,New Hampshire,37:07,322
+703,388,Vasudha Patil,21,F,Westford,Massachusetts,37:24,323
+704,844,Carolina Sholl,34,F,Nashua,New Hampshire,37:26,324
+705,305,Alexia Saucedo,23,F,SOMERVILLE,Massachusetts,37:27,325
+706,301,Jamie Maddock,22,M,NASHUA,New Hampshire,37:28,381
+707,1025,Kristen Sullivan,44,F,HUDSON,New Hampshire,37:33,326
+708,516,Jennifer Oconnor,48,F,NASHUA,New Hampshire,37:38,327
+709,869,Annie Connolly,19,F,Nashua,New Hampshire,37:38,328
+710,517,Mike Oconnor,49,M,NASHUA,New Hampshire,37:38,382
+711,113,Abby Drury,36,F,GREENFIELD,Massachusetts,37:40,329
+712,502,Nate Roy,24,M,NASHUA,New Hampshire,37:43,383
+713,589,Paul Guertin,59,M,Nashua,New Hampshire,37:43,384
+714,756,Julie StCyr,25,F,NASHUA,New Hampshire,37:43,330
+715,191,Laura Strandberg,54,F,PROVIDENCE,Rhode Island,37:44,331
+716,1104,Megan Bouthot,31,F,Tewksbury,Massachusetts,37:45,332
+717,56,Keegan Dolan,16,F,Nashua,New Hampshire,37:46,333
+718,1105,Madelyn Bouthot,35,F,Brighton,Massachusetts,37:46,334
+719,703,Suzy Torres,28,F,Nashua,New Hampshire,37:49,335
+720,702,Gavyn Torres,30,M,Nashua,New Hampshire,37:49,385
+721,22,Tim Krulikowski,52,M,NASHUA,New Hampshire,37:52,386
+722,771,Ryan Cady,33,M,NASHUA,New Hampshire,37:53,387
+723,474,Alexander Darbe,16,M,HUDSON,New Hampshire,37:54,388
+724,1117,Sue Joyce,58,F,Nashua,New Hampshire,37:56,336
+725,871,James Kostansek,55,M,Nashua,New Hampshire,37:58,389
+726,593,Sterling Rose,50,M,NASHUA,New Hampshire,38:03,390
+727,506,Allison Kraus,27,F,New York,New York,38:07,337
+728,202,Jennifer Dailey,43,F,HUDSON,New Hampshire,38:07,338
+729,312,Paige Pritchard,15,F,NASHUA,New Hampshire,38:08,339
+730,314,Jake Pritchard,46,M,NASHUA,New Hampshire,38:09,391
+731,679,Gino Orlando,33,M,Nashua,New Hampshire,38:10,392
+732,651,Nick Leykin,38,M,Rochester,New York,38:11,393
+733,344,Andrew Politi,20,M,Salem,Massachusetts,38:14,394
+734,345,Will Politi,18,M,Salem,Massachusetts,38:16,395
+735,445,Nicolette Carlton,15,F,Merrimack,New Hampshire,38:17,340
+736,365,Faith Kosiba,20,F,Dunstable,Massachusetts,38:17,341
+737,894,Julia Sisson,11,F,Nashua,New Hampshire,38:18,342
+738,669,Anna Blanchard,15,F,Nashua,New Hampshire,38:18,343
+739,434,Leon Dube,17,M,Nashua,New Hampshire,38:21,396
+740,433,Autumn Sommers,9,F,Nashua,New Hampshire,38:22,344
+741,895,Meaghan Sisson,39,F,Nashua,New Hampshire,38:23,345
+742,432,Ben Sommers,42,M,Nashua,New Hampshire,38:23,397
+743,968,Linda Phoeuth,38,F,HUDSON,New Hampshire,38:23,346
+744,789,Sonia Moran,9,F,CUMB FORESIDE,Maine,38:26,347
+745,896,Robert Sisson,42,M,Nashua,New Hampshire,38:28,398
+746,909,Matthew LaQuerre,38,M,Nashua,New Hampshire,38:28,399
+747,1088,Baihong Liu,22,M,New York,New York,38:31,400
+748,1089,Liam Hollander,22,M,Brookline,Massachusetts,38:31,401
+749,1039,Alex Hansbury,31,F,Westford,Massachusetts,38:32,348
+750,34,Mark Flaherty,41,M,Nashua,New Hampshire,38:32,402
+751,45,Kira Rich,8,F,Nashua,New Hampshire,38:32,349
+752,397,Cooper Hand,15,M,Nashua,New Hampshire,38:37,403
+753,1188,Heather Curran,57,F,Sykesville,Maryland,38:41,350
+754,53,Jenelle Dolan,45,F,Nashua,New Hampshire,38:42,351
+755,1020,Nicole Dieffenbacher,49,F,HOLLIS,New Hampshire,38:44,352
+756,1018,Joshua Dieffenbacher,9,M,HOLLIS,New Hampshire,38:47,404
+757,427,Brian Landry,57,M,Nashua,New Hampshire,38:47,405
+758,790,John Moran,54,M,CUMB FORESIDE,Maine,38:48,406
+759,405,Kelsea Campbell,29,F,North Hampton,New Hampshire,38:50,353
+760,403,Keegan Pepin,22,F,Manchester,New Hampshire,38:51,354
+761,111,Jennifer Neveu,48,F,NASHUA,New Hampshire,38:51,355
+762,984,Mohan Morusupalli,21,M,San Jose,California,38:53,407
+763,98,Nicholas Hosking,10,M,Hollis,New Hampshire,38:58,408
+764,442,Gabrielle Zipparo,15,F,Cary,North Carolina,38:58,356
+765,230,Ella MacDonald,12,F,Stoneham,Massachusetts,39:01,357
+766,229,Mike MacDonald,48,M,Stoneham,Massachusetts,39:01,409
+767,819,Kiera Stankard,15,F,Oakland,New Jersey,39:22,358
+768,1084,Craig Bridge,55,M,Nashua,New Hampshire,39:27,410
+769,1082,Seth Bridge,24,M,Nashua,New Hampshire,39:28,411
+770,1069,Elaine Ann Jurkiewicz,63,F,Westford,Massachusetts,39:30,359
+771,3,Joshua Lundquist,10,M,NASHUA,New Hampshire,39:35,412
+772,107,Lou Richard,73,M,NASHUA,New Hampshire,39:37,413
+773,1094,Gopal Kalluri,65,M,Nashua,New Hampshire,39:42,414
+774,864,Margaret Tsudis,36,F,Altadena,California,39:44,360
+775,163,Alex Amigo,24,M,Nashua,New Hampshire,39:47,415
+776,31,John Luong,20,M,Nashua,New Hampshire,39:47,416
+777,162,Denise Amigo,57,F,Nashua,New Hampshire,39:48,361
+778,796,Kyle Taylor,47,M,Mendon,Vermont,39:48,417
+779,797,Hazel Taylor,10,F,Mendon,Vermont,39:49,362
+780,1124,Irene Garuti,56,F,NASHUA,New Hampshire,39:58,363
+781,952,Abigail Knowlton,20,F,NASHUA,New Hampshire,40:01,364
+782,429,Mary Stevens,44,F,NASHUA,New Hampshire,40:01,365
+783,818,Sheila Stankard,49,F,Oakland,New Jersey,40:02,366
+784,1017,Elizabeth Palmer,35,F,HOLLIS,New Hampshire,40:12,367
+785,426,Sara Landry,57,F,Nashua,New Hampshire,40:17,368
+786,246,Nikki Foley,35,F,Pelham,New Hampshire,40:25,369
+787,466,Cameron Hooper,10,M,Nashua,New Hampshire,40:29,418
+788,468,Callie Hooper,8,F,Nashua,New Hampshire,40:29,370
+789,401,Rick Caldwell,43,M,PELHAM,New Hampshire,40:33,419
+790,467,David Hooper,50,M,Nashua,New Hampshire,40:34,420
+791,465,Kerry Hooper,45,F,Nashua,New Hampshire,40:36,371
+792,48,Jhansi Raja,24,F,NASHUA,New Hampshire,40:36,372
+793,245,Rick Anderson,65,M,Nashua,New Hampshire,40:36,421
+794,694,Kristen Levesque,57,F,Portland,Maine,40:39,373
+795,190,Jackson Porter,16,M,NASHUA,New Hampshire,40:45,422
+796,875,Jacqui Caefer,25,F,Dunstable,Massachusetts,40:51,374
+797,874,Shreya Puttagunta,24,F,Groton,Massachusetts,40:52,375
+798,189,Andrew Porter,18,M,NASHUA,New Hampshire,40:57,423
+799,1111,William Scanlon,51,M,Pepperell,Massachusetts,41:01,424
+800,893,Joseph Ranieri,52,M,Lowell,Massachusetts,41:01,425
+801,232,Nicole Jones,39,F,Lowell,Massachusetts,41:02,376
+802,233,Scott Arseneault,43,M,Pepperell,Massachusetts,41:03,426
+803,545,Catherine Levecque,27,F,WESTBROOK,Maine,41:08,377
+804,542,James Levecque,60,M,SACO,Maine,41:08,427
+805,974,Mark Cook,60,M,Brookline,New Hampshire,41:09,428
+806,973,Cynthia Hall,50,F,Brookline,New Hampshire,41:10,378
+807,124,William Montague,54,M,ANNAPOLIS,Maryland,41:18,429
+808,122,Wills Montague,18,M,ANNAPOLIS,Maryland,41:21,430
+809,1119,Peter Ward,34,M,Billerica,Massachusetts,41:22,431
+810,6,Sawyer Jones,12,M,NASHUA,New Hampshire,41:25,432
+811,723,Jon Shields,43,M,NASHUA,New Hampshire,41:27,433
+812,724,Laura Shields,41,F,NASHUA,New Hampshire,41:29,379
+813,1144,Derek Dunbury,25,M,Nashua,New Hampshire,41:38,434
+814,634,Logan Morgan,8,M,NASHUA,New Hampshire,41:38,435
+815,635,John-Paul Morgan,39,M,NASHUA,New Hampshire,41:39,436
+816,2,Aiden Lundquist,12,M,NASHUA,New Hampshire,41:46,437
+817,311,George Pritchard,11,M,NASHUA,New Hampshire,41:49,438
+818,185,Valerie O’Brien,50,F,Nashua,New Hampshire,41:51,380
+819,441,Annabelle Zipparo,12,F,Cary,North Carolina,41:53,381
+820,440,Stephanie Zipparo,45,F,Cary,North Carolina,42:06,382
+821,313,Kate Pritchard,47,F,NASHUA,New Hampshire,42:08,383
+822,226,Alex Lomando,9,M,Nashua,New Hampshire,42:09,439
+823,227,Tessa Lomando,7,F,Nashua,New Hampshire,42:11,384
+824,228,Matt Lomando,38,M,Nashua,New Hampshire,42:11,440
+825,1120,Ashley Monea,39,F,Brookline,New Hampshire,42:18,385
+826,192,Josiah Strandberg,83,M,PROVIDENCE,Rhode Island,42:19,441
+827,870,Sharon Kostansek,51,F,Nashua,New Hampshire,42:25,386
+828,1097,Frank Noah,29,M,Washington,District of Columbia,42:25,442
+829,1178,Danielle Zion,35,F,Charlestown,Massachusetts,42:28,387
+830,1179,Brian Sheridan,35,M,Charlestown,Massachusetts,42:28,443
+831,104,Arlene Boisvert,61,F,NASHUA,New Hampshire,42:36,388
+832,813,Paul Hill,50,M,Merrimack,New Hampshire,42:41,444
+833,159,Ashlee Cataldo,35,F,NASHUA,New Hampshire,42:44,389
+834,1212,Chloe Fryns,27,F,NASHUA,New Hampshire,42:53,390
+835,1,Amie Lundquist,51,F,NASHUA,New Hampshire,42:55,391
+836,705,Kevin Bader,38,M,ST AUGUSTINE,Florida,42:57,445
+837,398,Caitlin Hand,34,F,Nashua,New Hampshire,43:00,392
+838,649,Micayla Burrows,32,F,Nashua,New Hampshire,43:25,393
+839,1030,Diane Shaughnessy,79,F,Westford,Massachusetts,43:25,394
+840,498,Juliana Russo,22,F,Nashua,New Hampshire,43:25,395
+841,68,Angelos Dardagiannopoulos,33,M,NASHUA,New Hampshire,43:31,446
+842,381,Dylan Grantham,23,M,Nashua,New Hampshire,43:33,447
+843,106,Nancy Richard,69,F,Nashua,New Hampshire,43:39,396
+844,55,Haylee Dolan,18,F,Nashua,New Hampshire,43:49,397
+845,361,Shaun Nelson,45,M,NASHUA,New Hampshire,43:53,448
+846,108,Abbie Leclerc,12,F,Nashua,New Hampshire,43:53,398
+847,766,Michael Gagnon,62,M,Shelton,Connecticut,43:55,449
+848,109,Jacob Leclerc,17,M,Nashua,New Hampshire,43:56,450
+849,908,Luke Zavagnin,8,M,Chelmsford,Massachusetts,44:07,451
+850,907,Anthony Zavagnin,43,M,Chelmsford,Massachusetts,44:07,452
+851,475,Alexa Darbe,50,F,HUDSON,New Hampshire,44:13,399
+852,471,Karen Meyer,47,F,HUDSON,New Hampshire,44:13,400
+853,650,William Booze,36,M,Nashua,New Hampshire,44:19,453
+854,480,Samuel Newell,16,M,TYNGSBORO,Massachusetts,44:26,454
+855,929,Theresa Hammond,29,F,WOBURN,Massachusetts,44:30,401
+856,1132,Riya Shroff,15,F,Nashua,New Hampshire,44:51,402
+857,1046,Deepa Matta,51,F,Nashua,New Hampshire,44:52,403
+858,620,John Wendel,37,M,NASHUA,New Hampshire,44:59,455
+859,1160,William Arya,41,M,Nashua,New Hampshire,45:00,456
+860,765,Terry Driscoll,60,F,Nashua,Massachusetts,45:01,404
+861,1202,Quasmir Walker,37,F,CLAREMONT,New Hampshire,45:12,405
+862,856,Coraima Kulak,31,F,NASHUA,New Hampshire,45:12,406
+863,834,Rachel McCann,31,F,CLAREMONT,New Hampshire,45:12,407
+864,255,Lance Hult,59,M,Nashua,New Hampshire,45:23,457
+865,727,Sarah Rosenberg,48,F,TYNGSBORO,Massachusetts,45:24,408
+866,1049,Erin Coleman,35,F,Chelmsford,Massachusetts,45:44,409
+867,664,Virginia Vetter,43,F,ST AUGUSTINE,Florida,45:45,410
+868,1048,Maddie Downes,25,F,Methuen,Massachusetts,45:45,411
+869,1153,Danielle Mcleod,35,F,Dunstable,Massachusetts,45:45,412
+870,663,Elizabeth Vetter,46,F,ST AUGUSTINE,Florida,45:47,413
+871,257,Cathy Hult,58,F,Nashua,New Hampshire,45:51,414
+872,551,Abigail Gentes,26,F,Nashua,New Hampshire,46:21,415
+873,689,Destiny Nunez-Acosta,25,F,NASHUA,New Hampshire,46:24,416
+874,733,Kelly Driscoll,28,F,Nashua,New Hampshire,46:32,417
+875,1023,Eric Lilienfeld,32,M,Nashua,New Hampshire,46:42,458
+876,995,Victoria Sullivan,29,F,Nashua,New Hampshire,46:59,418
+877,272,Kevin Coyle,65,M,Nashua,New Hampshire,47:09,459
+878,625,Robert KATZ,16,M,NASHUA,New Hampshire,47:33,460
+879,627,Benjamin KATZ,21,M,NASHUA,New Hampshire,47:34,461
+880,938,Elizabeth Cambo-Hughes,39,F,Nashua,New Hampshire,47:38,419
+881,985,Sharma Anupindi,65,M,San Jose,California,47:46,462
+882,32,Kaitlyn Tello,19,F,Nashua,New Hampshire,47:50,420
+883,566,Maddie Sewade,22,F,Nashua,New Hampshire,47:51,421
+884,25,Lizzie Deck,22,F,NASHUA,New Hampshire,47:58,422
+885,23,Tracy Krulikowski,49,F,NASHUA,New Hampshire,47:58,423
+886,369,Kelci Winch,34,F,Milford,New Hampshire,48:16,424
+887,1186,Declan Ariloa,15,M,Sykesville,Maryland,48:19,463
+888,885,Sophia Malorzo,17,F,Nashua,New Hampshire,48:35,425
+889,342,Ava Natalino,18,F,Hollis,New Hampshire,48:36,426
+890,1204,Stephanie McMahon,54,F,Nashua,New Hampshire,48:37,427
+891,948,Maureen Curran,57,F,NASHUA,New Hampshire,48:42,428
+892,94,Fred Dussault,55,M,HUDSON,New Hampshire,48:44,464
+893,95,Diane Dussault,50,F,HUDSON,New Hampshire,48:44,429
+894,626,MICHELLE KATZ,47,F,NASHUA,New Hampshire,48:50,430
+895,633,Jaxson Morgan,12,M,NASHUA,New Hampshire,49:45,465
+896,636,Stephanie Morgan,38,F,NASHUA,New Hampshire,49:50,431
+897,160,Stephen Cataldo,34,M,NASHUA,New Hampshire,50:32,466
+898,158,Paisley Cataldo,7,F,NASHUA,New Hampshire,50:32,432
+899,550,Jerry Gentes,63,M,Nashua,New Hampshire,50:45,467
+900,549,Christine Gentes,57,F,Nashua,New Hampshire,50:47,433
+901,481,Rebecca Newell,51,F,TYNGSBORO,Massachusetts,50:56,434
+902,1109,William Scanlon,22,M,Pepperell,Massachusetts,51:01,468
+903,507,Mara Grigas-Lewis,16,F,Nashua,New Hampshire,51:02,435
+904,514,Isabel Albright,18,F,Groton,Massachusetts,51:02,436
+905,1107,Meredyth Scanlon,49,F,Ayer,Massachusetts,51:16,437
+906,41,Christine Reel,52,F,NASHUA,New Hampshire,51:35,438
+907,555,Joshua Henriques,24,M,Lowell,Massachusetts,51:38,469
+908,554,Kate Henriques,25,F,Lowell,Massachusetts,51:38,439
+909,275,Brenda Poznanski,65,F,NASHUA,New Hampshire,51:43,440
+910,277,Bridget Poznanski,33,F,Arlington,Massachusetts,51:49,441
+911,978,Tori Burket,8,F,Hudson,New Hampshire,51:50,442
+912,977,Debbie Macalalad,41,F,Hudson,New Hampshire,51:51,443
+913,36,Ann Flaherty,46,F,Nashua,New Hampshire,51:54,444
+914,42,Ami Rich,39,F,Nashua,New Hampshire,51:54,445
+915,682,Benjamin Oram,9,M,Merrimack,New Hampshire,52:21,470
+916,681,Maria Oram,47,F,Merrimack,New Hampshire,52:21,446
+917,100,Dennis Mendoza,53,M,NASHUA,New Hampshire,52:48,471
+918,808,James Nalen,54,M,NASHUA,New Hampshire,52:59,472
+919,806,Marie Nalen,15,F,NASHUA,New Hampshire,53:00,447
+920,1155,RJ Marino,24,F,MilfordMikford,New Hampshire,53:04,448
+921,330,Andrew Tall,23,M,Nashua,New Hampshire,53:05,473
+922,476,Eric Darbe,51,M,HUDSON,New Hampshire,53:05,474
+923,1154,Olivia Blanchet,24,F,MilfordMikford,New Hampshire,53:06,449
+924,1040,Matthew Carpentier,30,M,Hudson,New Hampshire,53:08,475
+925,1041,Rachael Burnell,33,F,Hudson,New Hampshire,53:08,450
+926,328,Leanne Tall,53,F,Nashua,New Hampshire,53:08,451
+927,1002,Olivia Carpentier,27,F,Hudson,New Hampshire,53:09,452
+928,235,Elizabeth Mague,67,F,NASHUA,New Hampshire,53:15,453
+929,234,David Mague,69,M,NASHUA,New Hampshire,53:21,476
+930,1003,Norma LaForest,52,F,WESTFIELD,Massachusetts,53:24,454
+931,971,Will McCarthy,57,M,NEWTON U F,Massachusetts,53:27,477
+932,1038,Alun Meredith,62,M,Porth,Wales [Cymru GB-CYM],53:32,478
+933,887,Douglas Hisey,65,M,Exton,Pennsylvania,53:33,479
+934,509,Lindsey Sieber,35,F,Chelmsford,Massachusetts,53:37,455
+935,209,Cait Lomando,39,F,Nashua,New Hampshire,53:41,456
+936,458,Gwendolyn Fabri,24,F,Nashua,New Hampshire,54:04,457
+937,1184,Corey Farr,28,M,Nashua,New Hampshire,54:04,480
+938,77,Anna Farr,25,F,Nashua,New Hampshire,54:04,458
+939,460,Kari Medeiros,54,F,Nashua,New Hampshire,54:06,459
+940,457,Diane Fabri,55,F,Nashua,New Hampshire,54:07,460
+941,815,Cristy Surette,42,F,Merrimack,New Hampshire,54:13,461
+942,169,Stephanie Herlihy,45,F,NASHUA,New Hampshire,54:13,462
+943,175,Rebecca Perkins,57,F,NASHUA,New Hampshire,54:14,463
+944,86,Lee Harley,53,M,Lexington,South Carolina,54:30,481
+945,459,Candace Lobdell,62,F,Nashua,New Hampshire,54:33,464
+946,786,Kimberly Taylor,52,F,Nashua,New Hampshire,54:47,465
+947,785,Donna Vermette,60,F,Nashua,New Hampshire,54:48,466
+948,379,Jen Vogel,52,F,Nashua,New Hampshire,54:49,467
+949,455,JESSICA HALL-BREAULT,47,F,Nashua,New Hampshire,55:03,468
+950,456,Timothy Breault,46,M,Nashua,New Hampshire,55:04,482
+951,1140,Walter Cotito,13,M,Nashua,New Hampshire,55:11,483
+952,1137,Christopher Mulligan,56,M,HUDSON,New Hampshire,55:17,484
+953,1138,Diane Mulligan,57,F,HUDSON,New Hampshire,55:19,469
+954,630,Marquem Shafe,64,M,Burlington,Massachusetts,55:53,485
+955,629,Bernadette St John,62,F,Burlington,Massachusetts,55:54,470
+956,512,George Bailey,12,M,Lowell,Massachusetts,56:39,486
+957,1043,Jack Newbold,12,M,Nashua,New Hampshire,56:43,487
+958,116,Lori Bourgeois,48,F,Nashua,New Hampshire,56:45,471
+959,28,Leanne O'Donnell,50,F,Nashua,New Hampshire,56:46,472
+960,513,Carrie Cowgill,42,F,Lowell,Massachusetts,57:01,473
+961,171,William Taynor,17,M,PEPPERELL,Massachusetts,57:14,488
+962,167,Emma Herlihy,14,F,NASHUA,New Hampshire,57:14,474
+963,172,Joshua Taynor,14,M,PEPPERELL,Massachusetts,57:14,489
+964,168,Abigail Herlihy,18,F,NASHUA,New Hampshire,57:15,475
+965,1026,Audrey Sullivan,14,F,HUDSON,New Hampshire,57:20,476
+966,395,Raena Gotham,38,F,Nashua,New Hampshire,57:22,477
+967,421,Nathaniel Gotham,7,M,Nashua,New Hampshire,57:23,490
+968,294,Jennifer Martel,53,F,Nashua,New Hampshire,57:26,478
+969,295,Steven Martel,56,M,Nashua,New Hampshire,57:27,491
+970,173,James Taynor,48,M,PEPPERELL,Massachusetts,57:28,492
+971,170,Mark Herlihy,46,M,NASHUA,New Hampshire,57:29,493
+972,174,Amy Taynor,46,F,PEPPERELL,Massachusetts,57:31,479
+973,1042,Johanna Lisle Newbold,47,F,Nashua,New Hampshire,57:41,480
+974,544,Miuccia Levecque,33,F,NASHUA,New Hampshire,57:56,481
+975,543,Philip Levecque,32,M,NASHUA,New Hampshire,57:58,494
+976,199,Avery Harnois,13,F,PELHAM,New Hampshire,58:04,482
+977,196,Ashley Wood,11,F,PELHAM,New Hampshire,58:04,483
+978,939,David Hughes,43,M,Nashua,New Hampshire,58:09,495
+979,745,Elizabeth Vaughan,64,F,GOFFSTOWN,New Hampshire,58:14,484
+980,1037,Keira Comtois,20,F,Chelmsford,Massachusetts,58:23,485
+981,200,Rich Harnois,41,M,PELHAM,New Hampshire,58:25,496
+982,701,Lisa Robert,48,F,NASHUA,New Hampshire,58:59,486
+983,700,Torrick Moore,49,M,NASHUA,New Hampshire,59:05,497
+984,321,Heather Jurewicz,45,F,HUDSON,New Hampshire,1:01:57,487
+985,577,Karen Boardman,39,F,Nashua,New Hampshire,1:01:58,488
+986,10,Amy Patenaude,48,F,NASHUA,New Hampshire,1:02:34,489
+987,890,Joe Roberts,31,M,NASHUA,New Hampshire,1:02:57,498
+988,889,Melysa Roberts,31,F,NASHUA,New Hampshire,1:03:04,490
+989,335,Erin Scarpati,15,F,NASHUA,New Hampshire,1:03:29,491
+990,337,Anne Barry,45,F,NASHUA,New Hampshire,1:03:30,492
+991,334,Katie Scarpati,44,F,NASHUA,New Hampshire,1:04:15,493
+992,231,William Soubosky,78,M,Nashua,New Hampshire,1:06:16,499
