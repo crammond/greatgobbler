@@ -14,11 +14,11 @@ concurrency:
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
-  deploy-gh:
-    name: Check and deploy to GitHub Pages
+  check:
+    name: Lint, test and build
     runs-on: ubuntu-latest
     permissions:
-      contents: write
+      contents: read
     steps:
       - name: Checkout code
         uses: actions/checkout@v7
@@ -50,19 +50,40 @@ jobs:
       - name: Build
         run: npm run build
 
-      # Scans the build above, which is exactly what gets deployed.
       - name: Accessibility scan
         run: npm run test:a11y
 
-      - name: Check GitHub Status
+      # Hand the scanned build to the deploy job, so exactly what was checked gets deployed.
+      - name: Upload build
         if: github.event_name == 'push' && github.ref == 'refs/heads/master'
+        uses: actions/upload-artifact@v7
+        with:
+          name: site
+          path: build
+          retention-days: 1
+
+  deploy:
+    name: Deploy to GitHub Pages
+    needs: check
+    if: github.event_name == 'push' && github.ref == 'refs/heads/master'
+    runs-on: ubuntu-latest
+    # Only this job can push, and it runs no project code.
+    permissions:
+      contents: write
+    steps:
+      - name: Check GitHub Status
         uses: crazy-max/ghaction-github-status@v5
         with:
           overall_threshold: minor
           pages_threshold: partial_outage
 
+      - name: Download build
+        uses: actions/download-artifact@v8
+        with:
+          name: site
+          path: build
+
       - name: Deploy to GitHub Pages
-        if: github.event_name == 'push' && github.ref == 'refs/heads/master'
         uses: crazy-max/ghaction-github-pages@v5
         with:
           build_dir: build
