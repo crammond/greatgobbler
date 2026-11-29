@@ -17,13 +17,13 @@
 </script>
 
 <figure>
-  <div class="chart" class:focused={highlighted != null}>
+  <div class={['chart', { focused: highlighted != null }]}>
     {#each years as r (r.year)}
       <a
-        class="bar"
-        class:alumni={r.alumni}
-        class:missing={r.finishers == null}
-        class:active={highlighted === r.year}
+        class={[
+          'bar',
+          { alumni: r.alumni, missing: r.finishers == null, active: highlighted === r.year }
+        ]}
         href={resultLink(r)}
         target="_blank"
         rel="external noopener noreferrer"

@@ -1,26 +1,49 @@
 :root {
   /*
    * Follows the system setting unless the theme toggle has set data-theme on <html>.
-   * Each colour below is light-dark(light value, dark value).
+   * Colours that change between schemes keep their raw -light and -dark values, and the
+   * plain token picks one with light-dark().
    */
   color-scheme: light dark;
 
-  --cream: light-dark(#fbf5ec, #151a16);
-  --paper: light-dark(#fffdf9, #1d231e);
-  --ink: light-dark(#33200f, #ece6dc);
-  --muted: light-dark(#74604f, #a9a397);
-  --rule: light-dark(#e8dcca, #2e362f);
+  --cream-light: #fbf5ec;
+  --cream-dark: #151a16;
+  --cream: light-dark(var(--cream-light), var(--cream-dark));
+  --paper-light: #fffdf9;
+  --paper-dark: #1d231e;
+  --paper: light-dark(var(--paper-light), var(--paper-dark));
+  --ink-light: #33200f;
+  --ink-dark: #ece6dc;
+  --ink: light-dark(var(--ink-light), var(--ink-dark));
+  --muted-light: #74604f;
+  --muted-dark: #a9a397;
+  --muted: light-dark(var(--muted-light), var(--muted-dark));
+  --rule-light: #e8dcca;
+  --rule-dark: #2e362f;
+  --rule: light-dark(var(--rule-light), var(--rule-dark));
   /* Orange fills (buttons, bars, borders) stay the same; text accents lighten in dark mode. */
   --orange: #c4501a;
   --orange-dk: #9e3d10;
-  --accent: light-dark(#b04716, #e8844f);
-  --link: light-dark(#9e3d10, #f09a68);
-  --navy: light-dark(#1f3f73, #7fa6e6);
-  --navy-dk: light-dark(#142b52, #b8d0f5);
+  --accent-light: #b04716;
+  --accent-dark: #e8844f;
+  --accent: light-dark(var(--accent-light), var(--accent-dark));
+  --link-light: #9e3d10;
+  --link-dark: #f09a68;
+  --link: light-dark(var(--link-light), var(--link-dark));
+  --navy-light: #1f3f73;
+  --navy-dark: #7fa6e6;
+  --navy: light-dark(var(--navy-light), var(--navy-dark));
+  --navy-dk-light: #142b52;
+  --navy-dk-dark: #b8d0f5;
+  --navy-dk: light-dark(var(--navy-dk-light), var(--navy-dk-dark));
   --forest: #1f3b2d;
   --forest-ink: #c9d3c4;
-  --river: light-dark(#5a8db0, #4f7f9f);
-  --footer: light-dark(#2b4a5e, #1c3343);
+  --river-light: #5a8db0;
+  --river-dark: #4f7f9f;
+  --river: light-dark(var(--river-light), var(--river-dark));
+  --footer-light: #2b4a5e;
+  --footer-dark: #1c3343;
+  --footer: light-dark(var(--footer-light), var(--footer-dark));
   --footer-ink: #d4e1ea;
   /* Sponsor logos are made for white backgrounds, so their tiles stay light. */
   --logo-bg: #fff;
@@ -59,6 +82,8 @@
 
 html {
   -webkit-text-size-adjust: 100%;
+  /* Room for the sticky header, so focused elements and in-page jumps aren't hidden under it. */
+  scroll-padding-top: 5.5rem;
 }
 
 body {
@@ -66,6 +91,8 @@ body {
   background: var(--cream);
   color: var(--ink);
   font: 16px/1.6 var(--sans);
+  /* Scale fallback fonts to the web fonts' x-height, so text doesn't jump when they load. */
+  font-size-adjust: from-font;
 }
 
 a {
@@ -77,14 +104,6 @@ button:focus-visible {
   /* Dark bands (header, hero, footer) set --focus to white so the ring stays visible. */
   outline: 2px solid var(--focus, var(--orange));
   outline-offset: 3px;
-}
-
-@media (prefers-reduced-motion: reduce) {
-  *,
-  *::before,
-  *::after {
-    transition-duration: 0.01ms !important;
-  }
 }
 
 .skip {

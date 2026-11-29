@@ -5,11 +5,15 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta property="og:type" content="website" />
     <meta property="revision" content="%sveltekit.version%" />
+    <meta name="color-scheme" content="light dark" />
     <script>
       // Apply a saved Light/Dark choice before the page paints. No saved choice = follow the system.
       try {
         const theme = localStorage.getItem('theme');
-        if (theme === 'light' || theme === 'dark') document.documentElement.dataset.theme = theme;
+        if (theme === 'light' || theme === 'dark') {
+          document.documentElement.dataset.theme = theme;
+          document.querySelector('meta[name="color-scheme"]').content = theme;
+        }
       } catch {}
     </script>
     %sveltekit.head%

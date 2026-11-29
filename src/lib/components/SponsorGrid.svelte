@@ -30,8 +30,10 @@
     grid-template-columns: 1fr minmax(0, 1.4fr);
     align-items: center;
     gap: 24px 40px;
-    /* White box for the logo, so keep its text on the light palette too. */
-    color-scheme: light;
+    /* White box for the logo, so its text uses the light palette in both schemes. */
+    --ink: var(--ink-light);
+    --muted: var(--muted-light);
+    --accent: var(--accent-light);
     color: var(--ink);
     background: var(--logo-bg);
     border: 2px solid var(--orange);

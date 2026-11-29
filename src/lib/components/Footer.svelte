@@ -21,8 +21,8 @@
       </p>
       <p class="schools">
         Supporting Nashua North and South cross country and track
-        <img src={northLogo} alt="Nashua High School North" width="34" height="34" />
-        <img src={southLogo} alt="Nashua High School South" width="34" height="34" />
+        <img src={northLogo} alt="Nashua High School North" width="34" height="34" loading="lazy" />
+        <img src={southLogo} alt="Nashua High School South" width="34" height="34" loading="lazy" />
       </p>
       <div class="theme"><ThemeToggle /></div>
     </div>

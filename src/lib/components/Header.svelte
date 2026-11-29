@@ -32,7 +32,7 @@
 
 <svelte:window {onscroll} onkeydown={(e) => e.key === 'Escape' && (open = false)} />
 
-<header class:scrolled>
+<header class={{ scrolled }}>
   <nav class="wrap" aria-label="Main">
     <a class="brand" href={resolve('')}>
       {#if !isActive('')}
@@ -54,7 +54,7 @@
         <path class="bot" d="M4 17h16" />
       </svg>
     </button>
-    <ul id="nav-links" class:open>
+    <ul id="nav-links" class={{ open }}>
       {#each items as { key, name } (key)}
         <li>
           <a href={resolve(key)} aria-current={isActive(key) ? 'page' : undefined}>{name}</a>
@@ -90,7 +90,10 @@
     gap: 16px;
     padding-top: 18px;
     padding-bottom: 18px;
-    transition: padding 0.2s;
+
+    @media (prefers-reduced-motion: no-preference) {
+      transition: padding 0.2s;
+    }
   }
 
   .scrolled nav {
@@ -112,7 +115,10 @@
   .brand img {
     height: 40px;
     width: auto;
-    transition: height 0.2s;
+
+    @media (prefers-reduced-motion: no-preference) {
+      transition: height 0.2s;
+    }
   }
 
   .scrolled .brand img {
@@ -142,7 +148,7 @@
 
   ul a[aria-current='page'] {
     text-decoration: underline;
-    text-decoration-color: var(--orange);
+    text-decoration-color: #e8844f;
     text-decoration-thickness: 2px;
     text-underline-offset: 6px;
   }
@@ -167,9 +173,13 @@
     stroke-width: 2;
     stroke-linecap: round;
     transform-origin: 12px 12px;
-    transition:
-      transform 0.2s,
-      opacity 0.2s;
+
+    /* The bars fold into an X; with reduced motion they just switch. */
+    @media (prefers-reduced-motion: no-preference) {
+      transition:
+        transform 0.2s,
+        opacity 0.2s;
+    }
   }
 
   .menu[aria-expanded='true'] .top {

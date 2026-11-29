@@ -36,7 +36,13 @@
     </div>
     <div class="art">
       <MineFallsLoop />
-      <img src={greatGobblerLogo} alt="The Great Gobbler" width="601" height="503" />
+      <img
+        src={greatGobblerLogo}
+        alt="The Great Gobbler"
+        width="601"
+        height="503"
+        fetchpriority="high"
+      />
     </div>
   </div>
 </div>
@@ -59,7 +65,7 @@
       <small>Presented by</small>
       {#if presentingSponsor}
         <a href={presentingSponsor.href} target="_blank" rel="external noopener noreferrer">
-          <img src={presentingSponsor.logo} alt={presentingSponsor.name} />
+          <img src={presentingSponsor.logo} alt={presentingSponsor.name} width="120" height="42" />
         </a>
       {/if}
     </div>

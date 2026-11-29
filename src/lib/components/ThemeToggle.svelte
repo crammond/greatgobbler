@@ -27,6 +27,9 @@
     const root = document.documentElement;
     if (value === 'system') delete root.dataset.theme;
     else root.dataset.theme = value;
+    // Keep the browser's own hint in step, so its default canvas matches too.
+    const meta = document.querySelector<HTMLMetaElement>('meta[name="color-scheme"]');
+    if (meta) meta.content = value === 'system' ? 'light dark' : value;
     try {
       if (value === 'system') localStorage.removeItem(KEY);
       else localStorage.setItem(KEY, value);
