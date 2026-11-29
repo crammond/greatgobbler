@@ -1,8 +1,7 @@
 <script lang="ts">
   import { resolve } from '$app/paths';
-  import greatGobblerLogo from '#lib/assets/gobblerlogo.png';
   import Contours from '#lib/components/Contours.svelte';
-  import MineFallsLoop from '#lib/components/MineFallsLoop.svelte';
+  import GobblerArt from '#lib/components/GobblerArt.svelte';
   import RiverDivider from '#lib/components/RiverDivider.svelte';
   import { links, race } from '#lib/race.ts';
   import { logoWidth, presentingSponsor, sponsorYear, supportingSponsors } from '#lib/sponsors.ts';
@@ -21,8 +20,8 @@
   <div class="wrap hero">
     <div>
       <div class="eyebrow">{race.edition} annual · {race.year}</div>
-      <h1>Nashua's Thanksgiving tradition</h1>
-      <p>
+      <h1 class="display">Nashua's Thanksgiving tradition</h1>
+      <p class="lede">
         Family, friends, Nashua High cross country alumni and the Greater Nashua community start the
         holiday together at Nashua High School South, all in support of the Nashua North and South
         cross country and track programs.
@@ -34,16 +33,7 @@
         <a class="btn ghost" href={resolve('results')}>Past results</a>
       </div>
     </div>
-    <div class="art">
-      <MineFallsLoop />
-      <img
-        src={greatGobblerLogo}
-        alt="The Great Gobbler"
-        width="601"
-        height="503"
-        fetchpriority="high"
-      />
-    </div>
+    <GobblerArt alt="The Great Gobbler" priority />
   </div>
 </div>
 
@@ -146,23 +136,8 @@
     color: var(--forest-label);
   }
 
-  h1 {
-    font-size: clamp(40px, 6vw, 58px);
-    line-height: 1.02;
-    margin: 12px 0 18px;
-  }
-
-  .hero p {
-    font-size: 18px;
+  .hero .lede {
     color: var(--forest-ink);
-    max-width: 40ch;
-    margin: 0 0 28px;
-  }
-
-  .actions {
-    display: flex;
-    gap: 8px;
-    flex-wrap: wrap;
   }
 
   .hero .btn.ghost {
@@ -173,25 +148,6 @@
   .hero .btn.ghost:hover {
     background: #fff;
     color: var(--forest);
-  }
-
-  .art {
-    position: relative;
-    max-width: 460px;
-    width: 100%;
-    justify-self: center;
-  }
-
-  .art :global(svg) {
-    opacity: 0.9;
-  }
-
-  .art img {
-    position: absolute;
-    width: 82%;
-    left: 9%;
-    top: 10%;
-    filter: drop-shadow(0 10px 18px rgb(0 0 0 / 0.25));
   }
 
   .raceday {
@@ -316,10 +272,7 @@
       grid-template-columns: 1fr;
       gap: 8px;
       padding-top: 24px;
-    }
-
-    .art {
-      max-width: 340px;
+      --art-width: 340px;
     }
 
     .raceday {

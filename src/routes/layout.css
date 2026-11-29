@@ -153,6 +153,26 @@ main {
   min-height: 60vh;
 }
 
+/* Large headline, intro paragraph and button row used at the top of feature pages. */
+.display {
+  font-size: clamp(40px, 6vw, 58px);
+  line-height: 1.02;
+  margin: 12px 0 18px;
+}
+
+.lede {
+  font-size: 18px;
+  color: var(--muted);
+  max-width: 40ch;
+  margin: 0 0 28px;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
 .eyebrow {
   text-transform: uppercase;
   letter-spacing: 0.14em;
