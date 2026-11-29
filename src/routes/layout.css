@@ -49,8 +49,8 @@
   --footer-ink: #d4e1ea;
   /* Sponsor logos are made for white backgrounds, so their tiles stay light. */
   --logo-bg: #fff;
-  --serif: Fraunces, Georgia, 'Times New Roman', serif;
-  --sans: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --serif: 'Fraunces Variable', Georgia, 'Times New Roman', serif;
+  --sans: 'Inter Variable', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
 }
 
 :root[data-theme='light'] {
