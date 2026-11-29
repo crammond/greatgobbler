@@ -1,21 +1,25 @@
 name: Deploy-To-Github-Pages
 
+# Pull requests run the checks; pushes to master run them and then deploy.
 on:
   push:
     branches:
       - master
+  pull_request:
+
+# One run at a time per branch or PR. A newer PR run replaces an older one; master runs queue
+# instead, so a deploy is never cut off partway.
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
   deploy-gh:
-    name: Deploy to GitHub Pages
+    name: Check and deploy to GitHub Pages
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     steps:
-      - name: Check GitHub Status
-        uses: crazy-max/ghaction-github-status@v5
-        with:
-          overall_threshold: minor
-          pages_threshold: partial_outage
-
       - name: Checkout code
         uses: actions/checkout@v7
 
@@ -26,13 +30,39 @@ jobs:
           cache: 'npm'
           cache-dependency-path: package-lock.json
 
-      - name: Install dependencies and build
-        run: |
-          npm ci
-          npm run build
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Lint
+        run: npm run lint
+
+      - name: Type check
+        run: npm run check
+
+      # The unit tests and the accessibility scan run headless Chromium through Playwright.
+      # --with-deps also installs the Linux libraries it needs.
+      - name: Install Playwright Chromium
+        run: npm run playwright:install -- --with-deps
+
+      - name: Unit tests
+        run: npm test
+
+      - name: Build
+        run: npm run build
+
+      # Scans the build above, which is exactly what gets deployed.
+      - name: Accessibility scan
+        run: npm run test:a11y
+
+      - name: Check GitHub Status
+        if: github.event_name == 'push' && github.ref == 'refs/heads/master'
+        uses: crazy-max/ghaction-github-status@v5
+        with:
+          overall_threshold: minor
+          pages_threshold: partial_outage
 
       - name: Deploy to GitHub Pages
-        if: success()
+        if: github.event_name == 'push' && github.ref == 'refs/heads/master'
         uses: crazy-max/ghaction-github-pages@v5
         with:
           build_dir: build

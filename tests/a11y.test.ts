@@ -1,11 +1,12 @@
 import AxeBuilder from '@axe-core/playwright';
+import { existsSync } from 'node:fs';
 import { chromium, type Browser } from 'playwright';
 import { preview, type PreviewServer } from 'vite';
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 
 /*
  * Accessibility scan of the built site with axe-core, in light and dark mode.
- * Run with `npm run test:a11y`, which builds the site first.
+ * Scans the existing build: run `npm run build` first, or `npm run test:a11y:build` for both.
  */
 
 const pages = ['/', '/results', '/sponsors'];
@@ -16,6 +17,9 @@ let browser: Browser;
 let origin: string;
 
 beforeAll(async () => {
+  if (!existsSync('build/index.html')) {
+    throw new Error('No build to scan: run `npm run build` first, or `npm run test:a11y:build`.');
+  }
   server = await preview({ preview: { port: 0 }, logLevel: 'silent' });
   origin = server.resolvedUrls!.local[0].replace(/\/$/, '');
   browser = await chromium.launch();

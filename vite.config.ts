@@ -34,7 +34,7 @@ export default defineConfig({
         }
       },
       {
-        // Scans the built site; run with `npm run test:a11y`.
+        // Scans the built site; run `npm run build` first, then `npm run test:a11y`.
         extends: './vite.config.ts',
         test: {
           name: 'a11y',
