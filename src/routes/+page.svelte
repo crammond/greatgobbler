@@ -143,7 +143,7 @@
   }
 
   .hero .eyebrow {
-    color: #e9a27a;
+    color: var(--forest-label);
   }
 
   h1 {

@@ -38,6 +38,8 @@
   --navy-dk: light-dark(var(--navy-dk-light), var(--navy-dk-dark));
   --forest: #1f3b2d;
   --forest-ink: #c9d3c4;
+  --forest-label: #e9a27a;
+  --forest-accent: #e8844f;
   --river-light: #5a8db0;
   --river-dark: #4f7f9f;
   --river: light-dark(var(--river-light), var(--river-dark));

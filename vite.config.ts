@@ -34,6 +34,17 @@ export default defineConfig({
         }
       },
       {
+        // Scans the built site; run with `npm run test:a11y`.
+        extends: './vite.config.ts',
+        test: {
+          name: 'a11y',
+          environment: 'node',
+          include: ['tests/a11y.test.ts'],
+          testTimeout: 30_000,
+          hookTimeout: 60_000
+        }
+      },
+      {
         extends: './vite.config.ts',
         test: {
           name: 'server',

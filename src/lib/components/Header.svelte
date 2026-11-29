@@ -148,7 +148,7 @@
 
   ul a[aria-current='page'] {
     text-decoration: underline;
-    text-decoration-color: #e8844f;
+    text-decoration-color: var(--forest-accent);
     text-decoration-thickness: 2px;
     text-underline-offset: 6px;
   }
