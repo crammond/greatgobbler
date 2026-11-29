@@ -26,11 +26,21 @@
   }
   onMount(onscroll);
 
+  let menuButton: HTMLButtonElement;
+  // Escape closes the phone menu. If focus was on one of its links, which are about to be hidden,
+  // move it to the menu button so keyboard users keep their place.
+  function onkeydown(e: KeyboardEvent) {
+    if (e.key !== 'Escape' || !open) return;
+    const focusInMenu = document.getElementById('nav-links')?.contains(document.activeElement);
+    open = false;
+    if (focusInMenu) menuButton.focus();
+  }
+
   const path = $derived(page.url.pathname.replace(/\/$/, ''));
   const isActive = (key: string) => path === `/${key}`.replace(/\/$/, '');
 </script>
 
-<svelte:window {onscroll} onkeydown={(e) => e.key === 'Escape' && (open = false)} />
+<svelte:window {onscroll} {onkeydown} />
 
 <header class={{ scrolled }}>
   <nav class="wrap" aria-label="Main">
@@ -41,6 +51,7 @@
       Great Gobbler 5K
     </a>
     <button
+      bind:this={menuButton}
       class="menu"
       aria-expanded={open}
       aria-controls="nav-links"

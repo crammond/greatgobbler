@@ -4,7 +4,7 @@
   const defaultTitle = 'Great Gobbler 5K';
 
   const defaultDescription =
-    "Nashua's Thanksgiving morning 5K since 2003. Results from every year, our sponsors, and the race's history, all in support of Nashua North and South cross country and track.";
+    "Nashua's Thanksgiving morning 5K since 2003, in support of Nashua North and South cross country and track. Results from every year, and the sponsors who make it possible.";
 
   let fullTitle = $derived(title ? `${title} | ${defaultTitle}` : defaultTitle);
   let metaDescription = $derived(description || defaultDescription);

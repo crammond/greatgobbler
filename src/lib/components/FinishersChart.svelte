@@ -7,6 +7,11 @@
   const highlighted = $derived(hovered ?? focused);
 
   const years = [...results].sort((a, b) => a.year - b.year);
+  const first = years[0].year;
+  // Label the first year and every fifth year. A fifth-year label right after the first one
+  // (2005 after 2003) is hidden on narrow screens, where the two would overlap.
+  const showLabel = (year: number) => year === first || year % 5 === 0;
+  const crowded = (year: number) => year !== first && year - first < 5;
 
   const label = (r: (typeof years)[number]) =>
     r.finishers == null
@@ -38,8 +43,8 @@
             ? '100%'
             : `${Math.max(2, (r.finishers / maxFinishers) * 100)}%`}
         ></span>
-        {#if r.year % 5 === 0 || r.year === years[0].year}
-          <em>{r.year}</em>
+        {#if showLabel(r.year)}
+          <em class={{ crowded: crowded(r.year) }}>{r.year}</em>
         {/if}
       </a>
     {/each}
@@ -162,6 +167,10 @@
   @media (max-width: 640px) {
     .bar {
       padding: 0 1.5px;
+    }
+
+    .bar em.crowded {
+      display: none;
     }
 
     .chart {

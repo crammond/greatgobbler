@@ -14,6 +14,6 @@
   <h1>{name} is on RunSignup</h1>
   <p>
     Taking you there now. If nothing happens,
-    <a {href} rel="external">go to {name} on RunSignup</a>.
+    <a {href} rel="external">continue to RunSignup</a>.
   </p>
 </div>
