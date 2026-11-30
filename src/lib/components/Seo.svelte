@@ -4,13 +4,15 @@
   const defaultTitle = 'Great Gobbler 5K';
 
   const defaultDescription =
-    'A Nashua Community Thanksgiving Tradition. Join runners, joggers and walkers for a morning of fun in support of the Nashua High School North and South boys and girls cross country programs.';
+    "Nashua's Thanksgiving morning 5K since 2003, in support of Nashua North and South cross country and track. Results from every year, and the sponsors who make it possible.";
 
+  let fullTitle = $derived(title ? `${title} | ${defaultTitle}` : defaultTitle);
   let metaDescription = $derived(description || defaultDescription);
 </script>
 
 <svelte:head>
+  <title>{fullTitle}</title>
   <meta name="description" content={metaDescription} />
-  <meta property="og:title" content={title ? `${title} | ${defaultTitle}` : defaultTitle} />
+  <meta property="og:title" content={fullTitle} />
   <meta property="og:description" content={metaDescription} />
 </svelte:head>

@@ -34,6 +34,17 @@ export default defineConfig({
         }
       },
       {
+        // Tests the built site; run `npm run build` first, then `npm run test:e2e`.
+        extends: './vite.config.ts',
+        test: {
+          name: 'e2e',
+          environment: 'node',
+          include: ['e2e/**/*.test.ts'],
+          testTimeout: 30_000,
+          hookTimeout: 60_000
+        }
+      },
+      {
         extends: './vite.config.ts',
         test: {
           name: 'server',

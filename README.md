@@ -25,3 +25,13 @@ You can preview the production build with:
 ```shell
 npm run preview
 ```
+
+## Testing
+
+```shell
+npm run playwright:install # once, to install the headless browser the tests use
+npm test # unit tests
+npm run test:e2e:build # build, then test layouts, behaviour and accessibility
+```
+
+`npm run lint` and `npm run check` check formatting, linting and types.

@@ -1,2 +1,7 @@
-<h2>Awards</h2>
-<p>Awards will be given to the top 3 male and female 5K competitors</p>
+<script lang="ts">
+  import MovedTo from '#lib/components/MovedTo.svelte';
+
+  let { data } = $props();
+</script>
+
+<MovedTo href={data.href} name="Awards" />

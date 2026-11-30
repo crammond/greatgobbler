@@ -1,0 +1,61 @@
+name: CI
+
+# Runs on pull requests, and as the first step of a deploy (deploy.yml).
+on:
+  pull_request:
+  workflow_call:
+
+# A newer run for a PR replaces an older one. The group can't use github.workflow: when deploy.yml
+# calls this workflow, that's "Deploy", and the two could end up in the same group.
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  check:
+    name: Lint, test and build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v7
+
+      - name: Setup Node
+        uses: actions/setup-node@v7
+        with:
+          node-version-file: '.nvmrc'
+          cache: 'npm'
+          cache-dependency-path: package-lock.json
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Lint
+        run: npm run lint
+
+      - name: Type check
+        run: npm run check
+
+      # The unit tests and the end-to-end tests run headless Chromium through Playwright.
+      # --with-deps also installs the Linux libraries it needs.
+      - name: Install Playwright Chromium
+        run: npm run playwright:install -- --with-deps
+
+      - name: Unit tests
+        run: npm test
+
+      - name: Build
+        run: npm run build
+
+      - name: End-to-end tests
+        run: npm run test:e2e
+
+      # Hand the tested build to the deploy job, so exactly what was checked gets deployed.
+      - name: Upload build
+        if: github.event_name == 'push' && github.ref == 'refs/heads/master'
+        uses: actions/upload-artifact@v7
+        with:
+          name: site
+          path: build
+          retention-days: 1
