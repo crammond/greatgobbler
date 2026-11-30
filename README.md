@@ -31,7 +31,7 @@ npm run preview
 ```shell
 npm run playwright:install # once, to install the headless browser the tests use
 npm test # unit tests
-npm run test:a11y:build # build, then scan pages for accessibility issues
+npm run test:e2e:build # build, then test layouts, behaviour and accessibility
 ```
 
 `npm run lint` and `npm run check` check formatting, linting and types.

@@ -34,12 +34,12 @@ export default defineConfig({
         }
       },
       {
-        // Scans the built site; run `npm run build` first, then `npm run test:a11y`.
+        // Tests the built site; run `npm run build` first, then `npm run test:e2e`.
         extends: './vite.config.ts',
         test: {
-          name: 'a11y',
+          name: 'e2e',
           environment: 'node',
-          include: ['tests/a11y.test.ts'],
+          include: ['e2e/**/*.test.ts'],
           testTimeout: 30_000,
           hookTimeout: 60_000
         }
