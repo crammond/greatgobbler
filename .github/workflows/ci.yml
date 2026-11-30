@@ -58,4 +58,6 @@ jobs:
         with:
           name: site
           path: build
+          # Keep .nojekyll: without it, GitHub Pages doesn't serve _app.
+          include-hidden-files: true
           retention-days: 1
