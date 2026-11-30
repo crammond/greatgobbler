@@ -23,8 +23,8 @@
       <h1 class="display">Nashua's Thanksgiving tradition</h1>
       <p class="lede">
         Family, friends, Nashua High cross country alumni and the Greater Nashua community start the
-        holiday together at Nashua High School South, all in support of the Nashua North and South
-        cross country and track programs.
+        holiday together in a healthy way, all in support of the Nashua North and South cross
+        country and track programs.
       </p>
       <div class="actions">
         <a class="btn" href={links.register} target="_blank" rel="external noopener noreferrer">
@@ -42,20 +42,20 @@
     <div>
       <small>Thanksgiving Day</small>
       <b>{race.date}</b>
+      <span>{race.venue}</span>
     </div>
     <div>
-      <small>Little Gobbler 400m</small>
-      <b>{race.kidsStart}</b>
-    </div>
-    <div>
-      <small>5K start</small>
-      <b>{race.fiveKStart}</b>
+      <small>Start times</small>
+      <ul class="times">
+        <li><b>{race.kidsStart}</b> <span>Little Gobbler 400m</span></li>
+        <li><b>{race.fiveKStart}</b> <span>5K</span></li>
+      </ul>
     </div>
     <div class="presented">
       <small>Presented by</small>
       {#if presentingSponsor}
         <a href={presentingSponsor.href} target="_blank" rel="external noopener noreferrer">
-          <img src={presentingSponsor.logo} alt={presentingSponsor.name} width="120" height="42" />
+          <img src={presentingSponsor.logo} alt={presentingSponsor.name} width="160" height="56" />
         </a>
       {/if}
     </div>
@@ -155,14 +155,14 @@
     margin-top: -36px;
     padding: 0;
     display: grid;
-    grid-template-columns: 1.35fr 1fr 1fr 1.5fr;
+    /* The date and times never wrap; the logo shrinks instead. */
+    grid-template-columns: repeat(2, minmax(max-content, 1fr)) minmax(0, 1fr);
     overflow: hidden;
   }
 
   .raceday > div {
     display: flex;
     flex-direction: column;
-    justify-content: space-between;
     gap: 4px;
     padding: 16px 22px;
     border-right: 1px solid var(--rule);
@@ -186,9 +186,24 @@
     font-size: 20px;
   }
 
+  .raceday span {
+    color: var(--muted);
+    font-size: 15px;
+  }
+
+  .times li {
+    display: grid;
+    grid-template-columns: 6.75rem 1fr;
+    align-items: baseline;
+  }
+
+  .presented {
+    text-align: center;
+  }
+
   .presented a {
     display: block;
-    align-self: flex-start;
+    margin: auto;
     /* A light chip so the logo stays legible in dark mode. */
     background: var(--logo-bg);
     border-radius: 8px;
@@ -197,11 +212,10 @@
 
   .presented img {
     display: block;
-    height: 42px;
+    height: 56px;
     width: auto;
     max-width: 100%;
     object-fit: contain;
-    object-position: left center;
   }
 
   section:not(.raceday) {
@@ -276,22 +290,21 @@
     }
 
     .raceday {
-      grid-template-columns: 1fr 1fr;
+      grid-template-columns: 1fr;
     }
 
-    .raceday > div:first-child {
-      grid-column: 1 / -1;
+    .raceday > div:not(:last-child) {
       border-right: 0;
       border-bottom: 1px solid var(--rule);
     }
 
-    .raceday > div:nth-child(3) {
-      border-right: 0;
+    .presented {
+      text-align: left;
     }
 
-    .raceday .presented {
-      grid-column: 1 / -1;
-      border-top: 1px solid var(--rule);
+    .presented a {
+      margin: 0;
+      align-self: flex-start;
     }
   }
 </style>

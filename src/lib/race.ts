@@ -5,6 +5,7 @@ export const race = {
   edition: '24th',
   year: 2026,
   date: 'Thu, Nov 26, 2026',
+  venue: 'Nashua High School South',
   kidsStart: '7:30 am',
   fiveKStart: '8:00 am'
 };
