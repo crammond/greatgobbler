@@ -1,0 +1,1 @@
+import"./DddS3xYc.js";var e=new URL(`../assets/gobblerlogo.BYKCpEPk.png`,import.meta.url).href;export{e as t};

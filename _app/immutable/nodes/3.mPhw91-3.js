@@ -1,0 +1,1 @@
+import{t as e}from"../chunks/DK3Fl9T5.js";import{t}from"../chunks/Dy-rrNcJ.js";import{H as n,V as r}from"../chunks/D62mQ072.js";import{t as i}from"../chunks/BoHHFtTm.js";var a=e({load:()=>o}),o=async()=>({href:t.awards,meta:{title:`Awards`}});function s(e,t){n(t,!0),i(e,{get href(){return t.data.href},name:`Awards`}),r()}export{s as component,a as universal};

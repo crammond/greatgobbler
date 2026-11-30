@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta property="og:type" content="website" />
+    <meta property="revision" content="dc1f4e9" />
+    <meta name="color-scheme" content="light dark" />
+    <script>
+      // Apply a saved Light/Dark choice before the page paints. No saved choice = follow the system.
+      try {
+        const theme = localStorage.getItem('theme');
+        if (theme === 'light' || theme === 'dark') {
+          document.documentElement.dataset.theme = theme;
+          document.querySelector('meta[name="color-scheme"]').content = theme;
+        }
+      } catch {}
+    </script>
+    <link href="/_app/immutable/entry/start.CySPxd1t.js" rel="modulepreload">
+		<link href="/_app/immutable/entry/payload.DSmR2FwN.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/DclECHGd.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/B6AavuOW.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/B_waYYvm.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/D62mQ072.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/DddS3xYc.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/eKaMWpHS.js" rel="modulepreload">
+		<link href="/_app/immutable/entry/app.yPcxrq7w.js" rel="modulepreload">
+		<link href="/_app/immutable/nodes/0.BOe6IFMS.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/DK3Fl9T5.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/BVd8iKAn.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/Cetc741T.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/Dy-rrNcJ.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/CzdpV40R.js" rel="modulepreload">
+		
+		<link href="/_app/immutable/assets/0.DL2yR9dw.css" rel="stylesheet">
+  </head>
+  <body data-sveltekit-preload-data="hover">
+    <div style="display: contents">
+			<script>
+				{
+					__sveltekit_bfukf1 = {
+						base: "",
+						version: "dc1f4e9"
+					};
+
+					const element = document.currentScript.parentElement;
+
+					import("/_app/immutable/entry/start.CySPxd1t.js").then(async (kit) => {
+						kit.init(__sveltekit_bfukf1);
+						const app = await import("/_app/immutable/entry/app.yPcxrq7w.js");
+						kit.start(app, element);
+					});
+				}
+			</script>
+		</div>
+  </body>
+</html>
