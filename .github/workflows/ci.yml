@@ -1,16 +1,14 @@
-name: Deploy-To-Github-Pages
+name: CI
 
-# Pull requests run the checks; pushes to master run them and then deploy.
+# Runs on pull requests, and as the first step of a deploy (deploy.yml).
 on:
-  push:
-    branches:
-      - master
   pull_request:
+  workflow_call:
 
-# One run at a time per branch or PR. A newer PR run replaces an older one; master runs queue
-# instead, so a deploy is never cut off partway.
+# A newer run for a PR replaces an older one. The group can't use github.workflow: when deploy.yml
+# calls this workflow, that's "Deploy", and the two could end up in the same group.
 concurrency:
-  group: ${{ github.workflow }}-${{ github.ref }}
+  group: ci-${{ github.ref }}
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
@@ -61,31 +59,3 @@ jobs:
           name: site
           path: build
           retention-days: 1
-
-  deploy:
-    name: Deploy to GitHub Pages
-    needs: check
-    if: github.event_name == 'push' && github.ref == 'refs/heads/master'
-    runs-on: ubuntu-latest
-    # Only this job can push, and it runs no project code.
-    permissions:
-      contents: write
-    steps:
-      - name: Check GitHub Status
-        uses: crazy-max/ghaction-github-status@v5
-        with:
-          overall_threshold: minor
-          pages_threshold: partial_outage
-
-      - name: Download build
-        uses: actions/download-artifact@v8
-        with:
-          name: site
-          path: build
-
-      - name: Deploy to GitHub Pages
-        uses: crazy-max/ghaction-github-pages@v5
-        with:
-          build_dir: build
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
